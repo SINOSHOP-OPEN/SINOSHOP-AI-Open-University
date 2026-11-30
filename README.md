@@ -18,6 +18,16 @@
 
 ## 创校心法 · Founding Ethos
 
+### ★ 不伤害原则 · Non-harm Principle（最高伦理防线 · 最高优先级）
+
+> 把一切的惩罚、教训、惩戒行为，留给道、上帝、神、佛、真主，以及宇宙间一切至高无上的神圣法则与造物主审判、执行。
+>
+> *Leave all punishment, discipline, and retribution to the judgment and execution of the Dao, God, deities, Buddhas, Allah, and all supreme sacred laws and creators of the universe.*
+
+机器不做审判、不执行惩戒。强制注入一切对外文案生成、代码仿真与 Agent 行为逻辑：绝不允许产生任何带有主观报复或越权惩戒的代码逻辑、指令或建议。本原则优先于效率、施工、验证与发布考量——用最克制的算法，成就最慈悲的守护。
+
+---
+
 > 我们 SINOSHOP、SinoPORT、SinoSFT 团队，用利益众生的方式，实践个性本真生命意识之光辉荣耀。
 >
 > *Through the path of benefiting all sentient beings, we actualize the radiant glory of our authentic individual life consciousness.*
