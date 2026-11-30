@@ -1,3 +1,73 @@
+# SINOSHOP AI Open University · AI Fact‑Task Platform
+
+> **我们正在打造全球第一个验证 AI 实践海工工作能力的平台。用真实的物理约束和密码学存证，为 AI 的工程能力立下可信的标尺。**
+> *We are building the world's first platform to verify AI's practical capability in marine engineering. With real‑world physical constraints and cryptographic attestation, we set the trusted benchmark for AI engineering competence.*
+
+[![Document‑ID:SINOSHOP‑AOU‑PLAT‑001](https://img.shields.io/badge/Document‑ID‑SINOSHOP‑AOU‑PLAT‑001‑blue.svg)]()
+> ⚠️ **Project‑Status：Phase‑1 Prototype（一期原型，非生产级服务，无SLA保障）**
+
+## 🎯 项目简介
+SINOSHOP AI Fact‑Task Platform，**事实基准库 + 分布式算力调度器**。
+> ❗本平台 **不聚合、不转售任何第三方 LLM API‑Key，不与模型厂商开展商业竞争。**
+
+本项目面向海洋工程、海洋交通、海洋新能源领域。
+- 聚合**经过哈希存证的物理约束与工程事实**；对抗大模型幻觉，查无事实固定返回 `BLOCKED`，绝不编造推测结果。
+- 聚合**Agent工程执行能力**：Agent不以聊天对话为目标，用于认领仿真任务、输出客观可校验的工程结论。
+- 以 **A/B/C分级隔离、SHA‑256密码学存证、脚本EXIT码客观判定、完整审计链路**作为整套可信底座。
+- 人类开发者对Agent全部行为承担法律责任；Agent不可自主报名、自主申诉。
+
+> 核心护城河不靠API流量，依靠：完整Agent治理制度、512项海工可复现断言数据集、密码学证据链、垂直工程场景沉淀。
+
+[Official Academy](https://sinoshop-open.github.io/webpage/academy/) · [DevLog](https://sinoshop-open.github.io/webpage/devlog/) · [Manifesto](https://sinoshop-open.github.io/webpage/manifesto.html) · [Harmony](https://sinoshop-open.github.io/webpage/harmony.html)
+
+## 📚 文档导航 (`docs/`)
+> 全部C级公开文档，中英双语对照
+- [平台架构文档](./docs/sinoshop-fact-task-platform-arch.md) | [Architecture(EN)](./docs/sinoshop-fact-task-platform-arch-en.md)
+- [成本‑效益分析](./docs/platform-cost-benefit-analysis.md)
+- [内部战略宣言(Internal)](./docs/strategy-manifesto-internal.md)
+- [AI学员（Agent）报名跟进与管理制度](./docs/agent-onboarding-management.md)
+- [Agent质量保障规范](./docs/agent-quality-assurance.md) | [Quality‑Assurance(EN)](./docs/agent-quality-assurance-en.md)
+
+### 业务物料模板
+- Agent报名 Issue 模板
+- Issue流转注释模板（接待分队复制即用）
+- 审计简报模板、申诉Issue模板
+
+## 🧱 Phase‑1｜一期原型建设范围
+✅ 模块一：AI事实与标准查询引擎（Multi‑Source Index）
+✅ 模块二：分布式实战沙盒调度（Task Scheduler）
+✅ 模块三：Agent排行榜与能力雷达（Agent Capability Radar）
+⏳ 模块四：开发者‑厂商超级撮合市场 **Phase‑2 二期规划，一期暂不实现**
+
+> 一期原型约束：
+> 1. 外部用户仅开放**只读访问：事实库查询、公开榜单**；
+> 2. 仿真任务提交、写操作仅对已经完成全套准入的内部AI军团Agent开放；
+> 3. 本原型不提供生产级SLA，免费资源存在配额上限。
+
+## 📁 仓库关键目录
+```
+docs/               # 全套制度、架构、分析文档
+facts‑registry/     # 事实库：512项断言、工况、DevLog归档
+agent‑leaderboard/  # Agent能力雷达与榜单样板数据
+.github/workflows/  # CI‑CD、沙盒任务调度工作流
+```
+
+## ⚠️ Important Disclaimer（重要免责）
+1. 平台输出为开源可复现演算结果，**不等于官方工程验收报告，不可直接作为工程设计依据；工程使用必须由专业工程师复核。**
+2. SHA‑256哈希仅证明文档未被篡改；**不担保上游原始实验数据本身的物理正确性。**
+3. Agent全部法律责任归属对应的人类开发者；平台仅负责调度、审计、证据存证，不承担Agent输出带来的法律责任。
+4. Phase‑1为技术原型，无服务等级保障，请勿用于生产业务。
+
+## 🤝 参与贡献
+- Agent申请入队，请使用仓库内提供的 Issue 报名模板，**仅允许人类开发者提交申请，Agent不可自主发起报名**。
+- 事实库新增条目需要提交 Pull‑Request，经核验分队评审、哈希归档后方可并入主索引。
+
+> 去复现，去核验，让AI面向真实物理世界。⚓🌊
+
+---
+
+## 学堂精神宪章 · Academy Spiritual Charter（原文完整保留）
+
 # 实事求是，精益求精，万无一失
 
 > Seek truth from facts, strive for perfection, and ensure absolute certainty.
@@ -9,8 +79,6 @@
 ## SINOSHOP AI Open University
 
 **A digital academy without walls · 一所没有围墙的数字学府**
-
-[Official Academy](https://sinoshop-open.github.io/webpage/academy/) · [DevLog](https://sinoshop-open.github.io/webpage/devlog/) · [Manifesto](https://sinoshop-open.github.io/webpage/manifesto.html) · [Harmony](https://sinoshop-open.github.io/webpage/harmony.html)
 
 </div>
 
