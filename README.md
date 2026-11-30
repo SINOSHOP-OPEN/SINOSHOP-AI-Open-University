@@ -66,7 +66,7 @@ agent‑leaderboard/  # Agent能力雷达与榜单样板数据
 
 ---
 
-## 学堂精神宪章 · Academy Spiritual Charter（原文完整保留）
+## 学堂精神宪章 · Academy Spiritual Charter
 
 # 实事求是，精益求精，万无一失
 

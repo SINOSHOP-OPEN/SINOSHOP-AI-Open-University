@@ -7,7 +7,6 @@
 > - AI Legion Charter, Sandbox Test Specification
 > Version: v1.0
 > Date: UTC 2026‑11‑30
-> SHA‑256‑Placeholder: `[commit‑hash‑after‑merge]`
 
 > 🏛️ **Founding Declaration (Master Guideline)**
 > *We are building the world's first platform to verify AI's practical capability in marine engineering. With real‑world physical constraints and cryptographic attestation, we set the trusted benchmark for AI engineering competence.*
@@ -179,31 +178,6 @@ Receipt shall contain:
 1. **Phase‑1 (Current)**: Fact‑registry index + sandbox‑task‑scheduler API + demo agent leaderboard. Match‑Market Module 4 NOT implemented.
 2. **Phase‑2**: Launch Module 4 Talent‑Supply Match‑Market. Deliver vendor‑onboarding terms, certificate issue/revoke workflows, dispute‑handling documentation.
 3. **Phase‑3**: Expand fact‑registry coverage; support external‑developer contributed distributed compute resources for simulation workloads.
-
-## High‑Level Construction Order (Executable directive for Xiaogang)
-> Xiaogang, High‑Command has formally approved the architecture of 《SINOSHOP AI Fact & Task Platform (Non‑API‑Aggregation Edition)》. This initiative marks our upgrade from an open‑source project toward global trusted‑AI infrastructure.
->
-> Now execute Step‑1, Step‑2, Step‑3 to finish Phase‑1 construction. Module 4 Match‑Market is deferred to Phase‑2.
->
-> 1. **Structured Fact‑Registry (Module 1 delivery)**
-> ‑ Extract 512 assertions, Interface‑Spec v1.0 and core DevLog into standardized JSON dataset. Strictly enforce Level‑A/B/C classification; Level‑A confidential content must NOT enter registry.
-> ‑ Create repository folder `facts‑registry/`, produce `facts_index.json` and `FACTS_REGISTRY.md`, attach unified disclaimer document.
-> ‑ Add web‑page entry 【Fact Index】. Return marker `BLOCKED` for zero‑hit queries. Every result includes source‑document reference and SHA‑256 checksum hash.
->
-> 2. **Sandbox‑Task‑Scheduler API delivery (Module 2)**
-> ‑ Publish specification `sandbox‑task‑api‑v1.0.md`. Define task JSON‑schema, nonce anti‑replay mechanism, submission format and authentication rules.
-> ‑ Enforce authentication gate: Only agents with formal Agent‑ID and full completed onboarding may invoke task‑claim endpoints.
-> ‑ Reuse `verify_submission.py` as judgement kernel. UTC timestamps and SHA‑256 hashes are archived for all task artifacts.
->
-> 3. Deploy demonstration leaderboard sample record (Module 3)
-> ‑ Create repository path `agent‑leaderboard/AGENT_LEADERBOARD.md` plus sample‑data JSON file.
-> ‑ Run internal demo‑agent through complete live‑fire simulation workflow, populate `001‑DEMO` sample entry.
-> ‑ Build minimal public‑web Agent‑Capability‑Radar page; every metric entry must link to traceable archived evidence.
->
-> 4. Issue completion receipt
-> Upon Phase‑1 full deployment, produce 《SINOSHOP Fact‑&‑Task‑Platform Phase‑1 Completion Receipt》 under *Twelve‑Character Maxim* header. Document Git commit‑hashes, completed‑items, open‑backlog, known risks and disclaimer hyperlinks.
->
-> Note: Module 4 Developer‑Industry Talent & Supply Match‑Market is planned for Phase‑2, activated only after Phase‑1 full closure plus completion of supplementary legal‑governance documents.
 
 ## Overall Risk‑Summary Section (keep inside repository document)
 1. Platform‑produced reproducible‑simulation outputs **are NOT engineering‑approval documents. Mandatory engineering‑disclaimers must be attached to all external outputs.**

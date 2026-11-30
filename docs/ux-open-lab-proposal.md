@@ -194,9 +194,9 @@
 > 文件存放路径：`docs/ux‑open‑lab‑proposal.md`
 > 配套关联：README.md首页入口、SV‑001教学页面、Sandbox仓库Release、GitHub Issue Forms模板配置。
 
-### 实施重点备忘（供实施团队，不写入正文）
+### 实施重点备忘 · Implementation Notes
 1. SV‑001样例**许可、来源、哈希必须写在Sandbox Release说明页面，不能仅存在本proposal文档；外部用户第一接触点是Release页面。**
 2. 三份示例报告**同时部署到Release包以及教学网页直链**，兼顾下载包和网页浏览两种访问路径。
 
 ---
-✅本版本可直接入库；P0完成之后，执行：**3名外部开发者实测 + 卡点记录 + Issue Forms实测**，验收通过后方启动P1。
+P0完成之后，执行：**3名外部开发者实测 + 卡点记录 + Issue Forms实测**，验收通过后方启动P1。
