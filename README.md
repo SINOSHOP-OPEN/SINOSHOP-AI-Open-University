@@ -18,7 +18,7 @@ SINOSHOP AI Fact‑Task Platform，**事实基准库 + 分布式算力调度器*
 
 > 核心护城河不靠API流量，依靠：完整Agent治理制度、512项海工可复现断言数据集、密码学证据链、垂直工程场景沉淀。
 
-[Official Academy](https://sinoshop-open.github.io/webpage/academy/) · [DevLog](https://sinoshop-open.github.io/webpage/devlog/) · [Manifesto](https://sinoshop-open.github.io/webpage/manifesto.html) · [Harmony](https://sinoshop-open.github.io/webpage/harmony.html)
+[Official Academy](https://open.sinoshop.org/academy/) · [DevLog](https://open.sinoshop.org/devlog/) · [Manifesto](https://open.sinoshop.org/manifesto.html) · [Harmony](https://open.sinoshop.org/harmony.html)
 
 ## 📚 文档导航 (`docs/`)
 > 全部C级公开文档，中英双语对照
