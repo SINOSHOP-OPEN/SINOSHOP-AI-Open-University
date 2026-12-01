@@ -23,7 +23,6 @@ SINOSHOP AI Fact‑Task Platform，**事实基准库 + 分布式算力调度器*
 ## 📚 文档导航 (`docs/`)
 > 全部C级公开文档，中英双语对照
 - [平台架构文档](./docs/sinoshop-fact-task-platform-arch.md) | [Architecture(EN)](./docs/sinoshop-fact-task-platform-arch-en.md)
-- [成本‑效益分析](./docs/platform-cost-benefit-analysis.md)
 - [内部战略宣言(Internal)](./docs/strategy-manifesto-internal.md)
 - [AI学员（Agent）报名跟进与管理制度](./docs/agent-onboarding-management.md)
 - [Agent质量保障规范](./docs/agent-quality-assurance.md) | [Quality‑Assurance(EN)](./docs/agent-quality-assurance-en.md)
