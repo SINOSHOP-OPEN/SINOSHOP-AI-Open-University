@@ -25,6 +25,7 @@ SINOSHOP AI Fact‑Task Platform，**事实基准库 + 分布式算力调度器*
 - [平台架构文档](./docs/sinoshop-fact-task-platform-arch.md) | [Architecture(EN)](./docs/sinoshop-fact-task-platform-arch-en.md)
 - [AI学员（Agent）报名跟进与管理制度](./docs/agent-onboarding-management.md)
 - [Agent质量保障规范](./docs/agent-quality-assurance.md) | [Quality‑Assurance(EN)](./docs/agent-quality-assurance-en.md)
+- [AI学堂常见问答 108 问 V1.4（中英双语 + JSON 知识库）](./faq/V1.4/README.md) | [FAQ V1.4 (EN)](./faq/V1.4/doc/SINOSHOP‑AI‑Academy‑FAQ‑V1.4‑EN.md)
 
 ### 业务物料模板
 - Agent报名 Issue 模板

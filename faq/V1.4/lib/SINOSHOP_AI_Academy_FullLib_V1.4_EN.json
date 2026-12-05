@@ -1,0 +1,1092 @@
+{
+  "keyword_map": {
+    "SINOSHOP AI Academy,AI Open Academy": [
+      "Q1"
+    ],
+    "Academy iron rule,PASS,manual pass forbidden": [
+      "Q2"
+    ],
+    "Evidence Triple‑Tuple,Assertion‑ID,EXIT,SHA‑256 hash": [
+      "Q3"
+    ],
+    "EXIT=0,EXIT=1,BLOCKED,script exit code": [
+      "Q4"
+    ],
+    "AI Tutor,direct judgement,working‑condition pass or not": [
+      "Q5"
+    ],
+    "DevLog,conversation log,audit log": [
+      "Q6"
+    ],
+    "A/B/C classification,Class‑A Class‑B Class‑C,document classification": [
+      "Q7"
+    ],
+    "out‑of‑knowledge‑base,GitHub Issue,beyond teaching‑materials": [
+      "Q8"
+    ],
+    "SINOSHOP Project,submerged floating tunnel,suspended harbour,ocean homeland": [
+      "Q9"
+    ],
+    "balance‑instead‑of‑support,buoyancy‑balance,no piers": [
+      "Q10"
+    ],
+    "submerged floating tunnel,Archimedes Bridge,no seabed‑rest,no above‑water‑surface": [
+      "Q11"
+    ],
+    "stable floating,floating capability,wind‑wave‑current,millimetre‑track‑smoothness": [
+      "Q12"
+    ],
+    "cross‑sea solution selection,ferry,bridge,subsea tunnel,submerged floating tunnel": [
+      "Q13"
+    ],
+    "Qiongzhou Strait,demonstration project,wind‑wave‑fog‑current closure": [
+      "Q14"
+    ],
+    "project status,computationally‑feasible‑verifiable‑manufacturable,not‑started,no‑open‑sea‑test‑segment": [
+      "Q15"
+    ],
+    "unified buoyancy budget,surplus buoyancy,reuse buoyancy": [
+      "Q16"
+    ],
+    "vertical profile,shore‑land segment,gentle ramp,sea‑surface floating‑bridge,deep‑submerged segment": [
+      "Q17"
+    ],
+    "nine‑segment floating‑bridge formula,1188‑metre,27‑metre modulus,suspended breakwater": [
+      "Q18"
+    ],
+    "standard modulus,27‑metre module,189‑metre outer width,connector": [
+      "Q19"
+    ],
+    "submergence depth,30‑metre,wave attenuation,navigation,emergency sinking margin": [
+      "Q20"
+    ],
+    "8100‑metre gentle ramp,floating‑modules,smooth longitudinal‑transition": [
+      "Q21"
+    ],
+    "seven‑pipe one‑way hub,highway,maglev,passenger‑freight‑railway,traffic‑pipe cluster": [
+      "Q22"
+    ],
+    "four water‑channels,shuttle‑boat,waiting‑berth cabin,pedestrian‑passage": [
+      "Q23"
+    ],
+    "Ocean Homeland six‑step chain,ocean‑generate‑electricity,electricity‑support‑vessels,vessels‑build‑bridges,bridges‑build‑cities": [
+      "Q24"
+    ],
+    "three core physical technologies,constant‑elevation tidal power generation,millisecond‑scale dynamic load cancellation,internal‑external pressure equalisation": [
+      "Q25"
+    ],
+    "constant‑elevation tidal power generation,tidal fluctuation,constant land‑relative‑elevation,marine‑energy recovery": [
+      "Q26"
+    ],
+    "millisecond‑scale dynamic load cancellation,feed‑forward pre‑positioning,counter‑weight offset,control loop": [
+      "Q27"
+    ],
+    "internal‑external pressure equalisation,pressure buffering,media relay,multi‑level defence,failure‑chain blocking": [
+      "Q28"
+    ],
+    "three‑technologies‑relationship,buoyancy‑budget,joint‑validation,adapt‑to‑loads‑not‑rigid‑resist": [
+      "Q29"
+    ],
+    "construction philosophy,shipyard‑assembly,towage‑docking‑interconnection,27‑metre beat": [
+      "Q30"
+    ],
+    "tenon‑and‑mortise sealing connection,geometric interlock,elastic‑seal,no‑hot‑work‑at‑sea": [
+      "Q31"
+    ],
+    "standard‑module categories,power‑generation,berth‑foundation,floating‑bridge‑mainbody,wave‑dissipation,external‑protection,traffic‑buoyancy‑box,pressure‑buffer": [
+      "Q32"
+    ],
+    "traffic buoyancy‑box,18‑metre width,4.5‑metre below pipe‑central‑axis": [
+      "Q33"
+    ],
+    "shore‑connection scheme,onshore‑yard,turn‑around‑manoeuvre,pedestrian‑approach‑bridge": [
+      "Q34"
+    ],
+    "suspended mangrove wave‑dissipation belt,wave‑dissipation,carbon sequestration,ecological‑restoration,suspended breakwater": [
+      "Q35"
+    ],
+    "deep‑sea computing cabin,surplus buoyancy,deep‑water natural‑cooling": [
+      "Q36"
+    ],
+    "deep‑sea aquaculture cabin,rigid tubular‑mainbody,closed‑loop water‑circulation": [
+      "Q37"
+    ],
+    "non‑stop shuttle‑boat,four‑phase hand‑over,waiting‑berthing‑docking‑detachment‑reset": [
+      "Q38"
+    ],
+    "prefabricated‑building,floating‑transport‑assembly,offshore‑living‑working‑space": [
+      "Q39"
+    ],
+    "Marine Dujiangyan,flow‑diversion‑stabilisation‑foundation,liveable‑settlement,concept‑metaphor": [
+      "Q40"
+    ],
+    "safety‑philosophy,failure‑assumption,failure‑as‑design‑input": [
+      "Q41"
+    ],
+    "three‑tier‑safety‑architecture,layered‑defence,degraded‑operation,ultimate‑backup‑escape": [
+      "Q42"
+    ],
+    "five‑level vibration‑mitigation chain,physical‑counter‑weight,virtual‑counter‑weight,macro‑water‑cushion,buffer‑water‑tank,micro‑vibration‑cancellation": [
+      "Q43"
+    ],
+    "mechanically self‑closing door,self‑weight‑buoyancy‑differential,abnormal‑water‑level,no‑power‑sensor‑actuator": [
+      "Q44"
+    ],
+    "power‑loss evacuation,evacuation‑stairways,hydrogen‑powered‑life‑capsule,three‑minute‑embarkation,total‑blackout": [
+      "Q45"
+    ],
+    "Clearance‑Code,compartment‑personnel‑check,evacuation‑incomplete‑judgement": [
+      "Q46"
+    ],
+    "grid‑style‑evacuation‑redundancy,3D‑escape‑mesh,graph‑theory‑verification,path‑redundancy": [
+      "Q47"
+    ],
+    "SV simulation,SV‑001 SV‑002 SV‑003 SV‑004 SV‑005 SV‑006": [
+      "Q48"
+    ],
+    "run‑sim‑sample,python sv001_demo.py,assertion_id exit_code source_sha256": [
+      "Q49"
+    ],
+    "modify‑working‑condition,BLOCKED,JSON‑input,delete‑condition‑file": [
+      "Q50"
+    ],
+    "teaching‑demo‑script,production‑assertion,not‑equal‑to‑physical‑acceptance": [
+      "Q51"
+    ],
+    "AI‑forbid‑direct‑sim‑result,reproducibility,Evidence‑Triple‑Tuple": [
+      "Q52"
+    ],
+    "BUNDLE_TAMPERED,hash‑verification‑fail,package‑tampered": [
+      "Q53"
+    ],
+    "homework‑provide‑hints‑only,reproducible‑engineering‑skill,copy‑answer‑useless": [
+      "Q54"
+    ],
+    "graduation‑practical‑requirement,run‑SV001‑SV002,triple‑tuple,exercise‑sandbox,sim‑report‑fragment": [
+      "Q55"
+    ],
+    "Chapter‑9‑AIGC‑training,spec‑card,forbidden‑item‑checklist,Prompt,consistency‑validation‑script": [
+      "Q56"
+    ],
+    "publishable‑dimension,exterior‑spec,forbid‑unauthorised‑derivation": [
+      "Q57"
+    ],
+    "generation‑forbidden‑list,control‑law,material‑ratio,calibration‑value,cost‑data": [
+      "Q58"
+    ],
+    "AIGC‑image‑labelling,concept‑sketch,teaching‑demo‑illustration,non‑measured‑label": [
+      "Q59"
+    ],
+    "submerged‑floating‑tunnel‑AI‑drawing,visual‑anchor‑point,script‑geometry‑spec": [
+      "Q60"
+    ],
+    "three‑tier‑asset‑governance,publicity‑class,validation‑class,collaboration‑class,hash‑notarisation‑ownership": [
+      "Q61"
+    ],
+    "digital‑notarisation,cryptographic‑hash‑fingerprint,timestamp,ownership‑distribution": [
+      "Q62"
+    ],
+    "health‑query‑handling,AI‑tutor‑reject‑health‑question,redirect‑official‑website": [
+      "Q63"
+    ],
+    "repository‑permission‑read‑only,no‑git‑no‑pipeline‑access,sandbox‑agent‑isolation": [
+      "Q64"
+    ],
+    "three‑tier‑result‑classification,verified,budget‑estimate,open‑gap,no‑mixed‑calculation": [
+      "Q65"
+    ],
+    "project‑boundary‑disclosure,construction‑not‑started,budget‑estimates,extreme‑condition‑unclosed‑sim,long‑term‑ecology‑unmonitored": [
+      "Q66"
+    ],
+    "approach‑bridge‑function,vehicle‑turn‑around,emergency‑muster,shore‑bridge‑settlement‑transfer‑interface": [
+      "Q67"
+    ],
+    "small‑vessel‑navigation‑layout,inner‑outer‑water‑channel,non‑stop‑shuttle‑boat,non‑official‑navigation‑parameter": [
+      "Q68"
+    ],
+    "large‑ship‑small‑vessel‑lane‑relation,vertical‑separation‑layout,controlled‑spec‑forbid‑reverse‑derivation": [
+      "Q69"
+    ],
+    "tunnel‑ramp‑gradient‑constraint,train‑vehicle‑dynamics,module‑modulus,watertight‑evacuation‑code,gradient‑value‑undisclosed": [
+      "Q70"
+    ],
+    "large‑ship‑lane‑width‑depth‑undisclosed,maritime‑authority‑official‑release,AI‑no‑fabricate‑parameter": [
+      "Q71"
+    ],
+    "earthquake‑resistant‑philosophy,horizontal‑seismic‑inertia‑force‑isolation,flexible‑anchoring,deep‑water‑zone,limited‑module‑relative‑displacement": [
+      "Q72"
+    ],
+    "tsunami‑mitigation‑strategy,deep‑water‑long‑wave‑attenuation,whole‑structure‑follow‑water‑level‑rise‑fall,no‑rigid‑hard‑resist‑extreme‑event‑claim": [
+      "Q73"
+    ],
+    "bionic‑truss‑groove‑hollow‑support‑structure,truss‑load‑path,groove‑flow‑drag‑reduction,hollow‑buoyancy‑light‑weight,A‑class‑wall‑thickness‑material‑confidential": [
+      "Q74"
+    ],
+    "configuration‑vs‑material‑formula‑distinction,appearance‑not‑equal‑to‑material‑recipe,forbid‑derive‑recipe‑from‑geometry": [
+      "Q75"
+    ],
+    "solid‑buoyancy‑unit‑concept,no‑inflatable‑chamber,shipyard‑full‑assembly‑outfitting‑test,marine‑towage‑docking‑interconnection": [
+      "Q76"
+    ],
+    "large‑floating‑module‑connection‑method,flexible‑anchoring‑joint,allow‑limited‑relative‑displacement,mooring‑positioning‑non‑rigid‑consolidation": [
+      "Q77"
+    ],
+    "no‑seabed‑pile‑foundation‑interpretation,buoyancy‑ballast‑force‑balance,flexible‑mooring‑anchor‑does‑not‑eliminate‑seabed‑anchors‑completely": [
+      "Q78"
+    ],
+    "pumped‑hydro‑energy‑storage‑principle,surplus‑electricity‑lift‑water‑high‑elevation‑release‑generate‑power,offshore‑platform‑elevation‑difference,macro‑energy‑dispatch‑mechanism": [
+      "Q79"
+    ],
+    "sand‑ceramic‑thermal‑insulation‑energy‑storage,thermal‑buffer‑medium,complementary‑electric‑thermal‑storage‑path,medium‑ratio‑temp‑capacity‑undisclosed": [
+      "Q80"
+    ],
+    "energy‑storage‑and‑three‑core‑tech‑relation,energy‑dispatch‑layer,recover‑position‑momentum‑regulation‑energy": [
+      "Q81"
+    ],
+    "breakwater‑three‑transverse‑zones,seaward‑pyramid‑zone,mangrove‑zone,garden‑zone,single‑breakwater‑total‑width‑300‑metre": [
+      "Q82"
+    ],
+    "pyramid‑cube‑segment‑wave‑dissipation‑power‑generation‑principle,seaward‑geometry‑dissipate‑wave‑energy,wave‑energy‑converter‑recover‑partial‑energy,efficiency‑component‑size‑controlled‑class": [
+      "Q83"
+    ],
+    "suspended‑mangrove‑vs‑suspended‑garden‑division‑of‑function,mangrove‑wave‑dissipation‑carbon‑sequestration,garden‑landscape‑live‑interface,mounted‑on‑breakwater‑no‑navigation‑space‑occupation": [
+      "Q84"
+    ],
+    "submerged‑U‑shaped‑suspended‑breakwater‑function,semi‑enclosed‑underwater‑wave‑dissipation‑cavity,attenuate‑inner‑zone‑wave‑energy,no‑sea‑surface‑lane‑occupation‑preserve‑seascape": [
+      "Q85"
+    ],
+    "wind‑turbine‑tower‑as‑pumped‑hydro‑ballast‑multi‑purpose‑component,capture‑wind‑energy‑provide‑structural‑mass,water‑level‑variation‑participate‑ballast‑adjustment‑strategy‑internal‑controlled": [
+      "Q86"
+    ],
+    "anti‑ship‑collision‑anti‑anchor‑dragging‑armour,outer‑protective‑layer,resist‑ship‑impact‑anchor‑scour‑thickness‑material‑layout‑forbidden‑zone": [
+      "Q87"
+    ],
+    "life‑platform‑elevation‑quantity‑disclosure‑boundary,elevation‑10‑metre,34‑evacuation‑stair‑56‑life‑capsule‑partial‑param‑controlled‑forbid‑new‑combination‑derivation": [
+      "Q88"
+    ],
+    "zig‑zag‑evacuation‑stair‑characteristic,double‑sided‑layout‑transverse‑inter‑connection‑3D‑escape‑mesh,total‑power‑loss‑mechanical‑self‑weight‑operation‑no‑sensor‑power‑supply‑required": [
+      "Q89"
+    ],
+    "per‑kilometre‑evacuation‑capacity‑target,seven‑pipe‑interconnected‑life‑platform,evacuate‑3000‑persons‑within‑three‑minutes‑performance‑goal‑not‑physical‑measured‑result": [
+      "Q90"
+    ],
+    "shell‑wall‑interior‑space‑re‑use‑ventilation‑natural‑light‑guidance‑solid‑buoyancy‑filling‑wall‑thickness‑material‑undisclosed": [
+      "Q91"
+    ],
+    "intelligent‑fire‑safety‑system‑components‑water‑curtain‑water‑mist‑wind‑curtain‑intelligent‑compartment‑door‑share‑shell‑cavity‑interlock‑logic‑act‑param‑controlled": [
+      "Q92"
+    ],
+    "intelligent‑compartment‑isolation‑door‑function,zone‑partition‑under‑accident‑block‑smoke‑water‑propagate‑mechanical‑self‑close‑upon‑power‑failure‑consistent‑Q44‑safety‑principle": [
+      "Q93"
+    ],
+    "self‑floating‑module‑independent‑depth‑keeping‑built‑in‑solid‑buoyancy‑ballast‑regulation‑maintain‑target‑water‑depth‑without‑neighbour‑module‑buoyancy‑support‑depth‑control‑param‑undisclosed": [
+      "Q94"
+    ],
+    "combined‑depth‑keeping‑suspension‑multiple‑independently‑depth‑locked‑modules‑linked‑by‑flexible‑anchoring‑joint‑individual‑force‑equilibrium‑collectively‑resist‑relative‑displacement‑homologous‑Q77‑flexible‑anchoring‑forbid‑unauthorised‑spec‑derivation": [
+      "Q95"
+    ],
+    "three‑breakwater‑platform‑each‑100‑metre‑width‑pyramid‑cube‑breakwater‑mangrove‑wave‑power‑platform‑garden‑power‑platform‑visual‑scene‑reference‑forbid‑other‑combination‑deduction": [
+      "Q96"
+    ],
+    "turbine‑venturi‑honeycomb‑flow‑guide‑duct‑working‑principle‑organise‑wave‑current‑into‑honeycomb‑flow‑channel‑drive‑turbine‑integrated‑wave‑dissipation‑power‑generation‑flow‑coeff‑blade‑geometry‑control‑law‑internal‑controlled": [
+      "Q97"
+    ],
+    "wave‑reduction‑target‑attenuate‑15‑metre‑incoming‑wave‑to‑0‑6‑metre‑performance‑goal‑no‑open‑sea‑measured‑data‑not‑acceptance‑criterion": [
+      "Q98"
+    ],
+    "constant‑elevation‑tidal‑power‑generation‑standard‑wording‑harness‑tidal‑level‑difference‑natural‑power‑generation‑without‑aux‑post‑energy‑maintain‑module‑land‑relative‑elevation‑constant‑energy‑recovery‑path‑control‑law‑cal‑value‑undisclosed": [
+      "Q99"
+    ],
+    "dynamic‑load‑cancellation‑standard‑wording‑equal‑magnitude‑opposite‑vector‑fixed‑action‑position‑instant‑power‑generation‑instant‑refers‑control‑loop‑response‑timescale‑not‑pavement‑flatness‑accept‑index‑implementation‑layer‑permanently‑internal‑controlled": [
+      "Q100"
+    ],
+    "suspended‑pile‑platform‑seismic‑isolation‑foundation‑concept‑adopted‑for‑land‑approach‑bridge‑mitigate‑seismic‑wave‑transmission‑toward‑super‑structure‑reduce‑quake‑damage‑pile‑type‑layout‑seismic‑param‑controlled‑class": [
+      "Q101"
+    ],
+    "highway‑railway‑approach‑bridge‑connection‑elevation‑+9‑metre‑above‑mean‑sea‑level‑visual‑reference‑only‑forbid‑reverse‑calculate‑long‑slope‑submergence‑depth": [
+      "Q102"
+    ],
+    "component‑unique‑id‑personnel‑unique‑id‑dynamic‑health‑state‑traceability‑support‑safety‑protection‑accountability‑audit‑internal‑log‑no‑personal‑health‑data‑exposed‑fully‑isolated‑from‑Shanesheng‑APP": [
+      "Q103"
+    ],
+    "intelligent‑anti‑smuggling‑system‑cross‑custom‑zone‑port‑compliance‑supervision‑assist‑detect‑abnormal‑mobility‑flows‑only‑describe‑business‑goal‑no‑internal‑implementation‑detail‑disclosure": [
+      "Q104"
+    ],
+    "seven‑through‑pipes‑three‑inter‑connection‑pipes‑3‑metre‑inter‑pipe‑connect‑human‑flow‑fresh‑air‑natural‑light‑water‑power‑distribution‑inter‑pipe‑not‑independent‑traffic‑lane‑overall‑seven‑pipe‑one‑way‑hub‑unchanged": [
+      "Q105"
+    ],
+    "traffic‑clear‑height‑8‑metre‑life‑platform‑elevation‑10‑metre‑34‑evacuation‑stair‑single‑stair‑net‑width‑2‑1‑metre‑two‑one‑way‑up‑stair‑inside‑green‑belt‑partial‑vertical‑projection‑overlap‑build‑3D‑redundant‑escape‑network": [
+      "Q106"
+    ],
+    "hydrogen‑powered‑life‑capsule‑chemical‑foam‑generate‑buoyancy‑autonomous‑ascent‑toward‑sea‑surface‑above‑30‑metre‑water‑depth‑starry‑sea‑sky‑scenery‑underwater‑fish‑view‑pure‑concept‑scene‑no‑physical‑open‑sea‑measurement": [
+      "Q107"
+    ],
+    "sea‑surface‑floating‑bridge‑total‑span‑1188‑metre‑three‑oblate‑cylinder‑transparent‑sightseeing‑tunnel‑300‑metre‑suspended‑breakwater‑platform‑day‑rise‑night‑fall‑slow‑floating‑landscape‑astronomical‑ruler‑star‑observatory‑heart‑heaven‑garden‑nine‑gates‑hundred‑wards‑marine‑dujiangyan‑flow‑splitting‑spur‑stabilising‑foundation‑floating‑pillar‑all‑concept‑scenarios": [
+      "Q108"
+    ],
+    "AI Open Academy": [
+      "Q1"
+    ],
+    "Evidence Triple‑Tuple": [
+      "Q3",
+      "Q52",
+      "Q54",
+      "Q55"
+    ],
+    "Assertion‑ID": [
+      "Q3"
+    ],
+    "Exit‑code": [
+      "Q3",
+      "Q50",
+      "Q52"
+    ],
+    "BLOCKED": [
+      "Q2",
+      "Q4",
+      "Q50"
+    ],
+    "DevLog": [
+      "Q55",
+      "Q6"
+    ],
+    "Contributor Agreement": [
+      "Q7"
+    ],
+    "Production‑grade assertion": [
+      "Q51"
+    ],
+    "BUNDLE_TAMPERED": [
+      "Q53"
+    ],
+    "Archimedes Bridge": [
+      "Q11"
+    ],
+    "Floating bridge": [
+      "Q18",
+      "Q9"
+    ],
+    "Suspended harbour": [
+      "Q9"
+    ],
+    "Ocean Homeland": [
+      "Q24",
+      "Q36",
+      "Q9"
+    ],
+    "Buoyancy‑suspension": [
+      "Q9"
+    ],
+    "Unified buoyancy budget": [
+      "Q16",
+      "Q9"
+    ],
+    "Surplus buoyancy": [
+      "Q16",
+      "Q36"
+    ],
+    "Live load": [
+      "Q10"
+    ],
+    "Ballast force": [
+      "Q10"
+    ],
+    "Self‑equilibrium": [
+      "Q10"
+    ],
+    "Open‑sea test segment": [
+      "Q15",
+      "Q66"
+    ],
+    "Modulus": [
+      "Q18",
+      "Q19",
+      "Q39",
+      "Q70"
+    ],
+    "Outer envelope width": [
+      "Q19"
+    ],
+    "Minor‑axis dimension": [
+      "Q19"
+    ],
+    "Transition ramp": [
+      "Q17"
+    ],
+    "Deep‑submerged core segment": [
+      "Q17"
+    ],
+    "Vertical profile": [
+      "Q17"
+    ],
+    "Water‑channel": [
+      "Q18",
+      "Q23",
+      "Q68"
+    ],
+    "Non‑stop shuttle boat": [
+      "Q38",
+      "Q68"
+    ],
+    "Waiting‑berth cabin": [
+      "Q23",
+      "Q68"
+    ],
+    "Seven‑pipe one‑way hub": [
+      "Q105",
+      "Q22"
+    ],
+    "Maglev track": [
+      "Q22"
+    ],
+    "Approach bridge": [
+      "Q67"
+    ],
+    "Watertight sealing": [
+      "Q31"
+    ],
+    "Solid‑buoyancy unit": [
+      "Q76",
+      "Q94"
+    ],
+    "Inflatable chamber": [
+      "Q76"
+    ],
+    "Berth foundation module": [
+      "Q32"
+    ],
+    "Wave‑dissipation module": [
+      "Q32"
+    ],
+    "Pressure‑buffer module": [
+      "Q32"
+    ],
+    "Constant‑elevation tidal power generation": [
+      "Q25"
+    ],
+    "Millisecond‑scale dynamic load cancellation": [
+      "Q25"
+    ],
+    "Internal‑external pressure equalisation": [
+      "Q25",
+      "Q28"
+    ],
+    "Feed‑forward pre‑positioning": [
+      "Q27"
+    ],
+    "Counter‑weight": [
+      "Q27",
+      "Q43"
+    ],
+    "Control‑loop response timescale": [
+      "Q100",
+      "Q27"
+    ],
+    "Hydrostatic pressure difference": [
+      "Q28"
+    ],
+    "Multi‑level defence": [
+      "Q28"
+    ],
+    "Control law": [
+      "Q25",
+      "Q58"
+    ],
+    "Calibration value": [
+      "Q25",
+      "Q99"
+    ],
+    "Material proportion": [
+      "Q25",
+      "Q58"
+    ],
+    "Suspended breakwater": [
+      "Q108",
+      "Q18",
+      "Q35",
+      "Q85"
+    ],
+    "Suspended mangrove wave‑dissipation belt": [
+      "Q35"
+    ],
+    "Seaward‑facing pyramid zone": [
+      "Q82"
+    ],
+    "Mangrove zone": [
+      "Q82",
+      "Q84"
+    ],
+    "Garden zone": [
+      "Q82",
+      "Q84"
+    ],
+    "Wave‑energy converter": [
+      "Q83"
+    ],
+    "Carbon sequestration": [
+      "Q35"
+    ],
+    "Deep‑sea computing cabin": [
+      "Q36"
+    ],
+    "Deep‑sea aquaculture cabin": [
+      "Q37"
+    ],
+    "Marine Dujiangyan": [
+      "Q40"
+    ],
+    "Pumped‑hydro energy storage": [
+      "Q79"
+    ],
+    "Sand‑ceramic thermal‑insulation energy‑storage": [
+      "Q80"
+    ],
+    "Wind‑turbine tower": [
+      "Q86"
+    ],
+    "Ballast adjustment": [
+      "Q86"
+    ],
+    "Failure‑assumption design": [
+      "Q41"
+    ],
+    "Layered‑defence": [
+      "Q42"
+    ],
+    "Degraded‑mode operation": [
+      "Q42"
+    ],
+    "Ultimate‑backup escape": [
+      "Q42"
+    ],
+    "Five‑level vibration‑mitigation defence chain": [
+      "Q43"
+    ],
+    "Mechanically self‑closing watertight door": [
+      "Q44"
+    ],
+    "Evacuation stairway": [
+      "Q45",
+      "Q88",
+      "Q89"
+    ],
+    "Hydrogen‑powered life capsule": [
+      "Q45"
+    ],
+    "Clearance‑Code": [
+      "Q46"
+    ],
+    "Grid‑style evacuation network": [
+      "Q47"
+    ],
+    "Life‑platform": [
+      "Q105",
+      "Q106",
+      "Q107",
+      "Q88",
+      "Q90"
+    ],
+    "Anti‑anchor‑dragging armour": [
+      "Q87"
+    ],
+    "Seismic inertial force": [
+      "Q72"
+    ],
+    "Flexible anchoring joint": [
+      "Q77",
+      "Q95"
+    ],
+    "Mooring‑anchor system": [
+      "Q77"
+    ],
+    "Relative displacement": [
+      "Q72",
+      "Q77",
+      "Q95"
+    ],
+    "Seabed pile‑foundation": [
+      "Q78"
+    ],
+    "Seismic‑isolation foundation": [
+      "Q101"
+    ],
+    "Working‑condition": [
+      "Q50",
+      "Q8"
+    ],
+    "Simulation prototype": [
+      "Q24"
+    ],
+    "Visual‑scene reference": [
+      "Q18",
+      "Q96"
+    ],
+    "Verified": [
+      "Q65"
+    ],
+    "Budget‑estimate": [
+      "Q65",
+      "Q66"
+    ],
+    "Open‑gap": [
+      "Q65"
+    ],
+    "Visual authenticity validation": [
+      "Q56"
+    ],
+    "Concept sketch": [
+      "Q59"
+    ],
+    "Not physically‑measured engineering rendering": [
+      "Q59"
+    ],
+    "Forbidden‑item checklist": [
+      "Q56"
+    ],
+    "Digital notarisation": [
+      "Q61",
+      "Q62"
+    ],
+    "Cryptographic hash fingerprint": [
+      "Q6",
+      "Q62"
+    ]
+  },
+  "qa_bank": {
+    "Q1": {
+      "question": "What is SINOSHOP AI Open Academy?",
+      "answer": "It is an open‑source teaching system targeting offshore‑industry practitioners, simulation engineers and AI / Agent developers. Its architecture contains three tiers, nine main chapters, Appendix‑A optional readings and Chapter‑9 specification training. Only Class‑C desensitized public materials are exposed. Access entry: `open.sinoshop.org/academy/textbook/`."
+    },
+    "Q2": {
+      "question": "What is the supreme iron rule of the Academy?",
+      "answer": "Humans can compose documentation text but cannot manually mark PASS. Engineering judgements are determined purely by local script return value EXIT=0. Missing data sources or script exceptions shall be labelled BLOCKED with no conclusion drawn."
+    },
+    "Q3": {
+      "question": "What is Evidence Triple‑Tuple?",
+      "answer": "It consists of Assertion‑ID, script exit‑code EXIT, SHA‑256 hash of data source. Absence of any single element makes the record INVALID and disqualifies it as valid engineering evidence."
+    },
+    "Q4": {
+      "question": "Meaning of EXIT=0 / EXIT=1 / BLOCKED",
+      "answer": "- EXIT=0: Assertion passes under given sample conditions\n- EXIT=1: Assertion fails under given sample conditions\n- BLOCKED: Data source missing or script malfunction. **No valid judgement can be made; it represents neither pass nor failure.**"
+    },
+    "Q5": {
+      "question": "Can AI Tutor directly tell whether a working condition passes?",
+      "answer": "No. The AI can only guide script execution, explain concepts and assist troubleshooting. Manually overriding script judgements counts as high‑risk privilege violation and will be intercepted."
+    },
+    "Q6": {
+      "question": "What is DevLog? Is it identical to AI conversation log?",
+      "answer": "DevLog is an append‑only engineering evidence ledger with immutable historical records secured by cryptographic hash fingerprints. AI conversation audit logs are stored independently and **cannot replace engineering DevLog**."
+    },
+    "Q7": {
+      "question": "Classification of Document Classes A / B / C",
+      "answer": "- Class‑A: Core confidential materials with physical isolation enforcement.\n- Class‑B: Controlled materials accessible under contributor agreement.\n- Class‑C: Desensitized public teaching resources. Only Class‑C content is loaded into trainee knowledge base."
+    },
+    "Q8": {
+      "question": "How to handle queries beyond knowledge‑base coverage?",
+      "answer": "Explicitly inform users that the question falls outside public teaching materials and guide GitHub‑Issue submission. Never fabricate working‑condition parameters, hash values or numerical constants."
+    },
+    "Q9": {
+      "question": "What is the SINOSHOP Project?",
+      "answer": "It is a comprehensive cross‑sea engineering suite: submerged floating tunnel, floating bridge, suspended harbour and ocean homeland. Its core concept replaces fixed supports with buoyancy‑suspension. Main structures are deployed in deep water where wave disturbance is largely attenuated. One unified buoyancy budget supports multi‑functions: transportation, underwater computing, mariculture, ecological restoration and human habitation. Suspended harbour serves as heavy‑duty hub, urban gateway and system‑wide integration core."
+    },
+    "Q10": {
+      "question": "What does “balance instead of support” mean?",
+      "answer": "Conventional offshore structures transfer loads to seabed foundations via piers and rely on structural strength for bearing capacity. Suspended engineering establishes self‑equilibrium among self‑weight, live loads, ballast force and buoyancy to maintain operational position. The deeper the water, the more economically competitive buoyancy‑based bearing becomes."
+    },
+    "Q11": {
+      "question": "Definition of Submerged Floating Tunnel (Archimedes Bridge)",
+      "answer": "Neither above sea surface nor resting upon seabed. Deployed within intermediate water layers; buoyancy delivers primary bearing capacity while mooring systems enforce positional constraints."
+    },
+    "Q12": {
+      "question": "Why the core difficulty lies in “stable floating” rather than “floating”?",
+      "answer": "Floating bodies are persistently disturbed by wind, waves, currents and ship‑generated waves, with disturbance timescales spanning from seconds to years. Railway transportation demands millimetre‑level track smoothness, which cannot be achieved merely through local structural stiffness against external excitation."
+    },
+    "Q13": {
+      "question": "Selection logic for cross‑sea transportation solutions",
+      "answer": "Ferry, small‑medium span bridges, fixed bridges, immersed tunnels and submerged floating tunnels have no absolute superiority over each other. Selection criteria include water depth, soft seabed geology, navigation requirements and ecological constraints. **Submerged floating schemes show comparative advantages under combined conditions: deep water, soft foundation, heavy navigation demand and ecologically sensitive environments.**"
+    },
+    "Q14": {
+      "question": "Why Qiongzhou Strait is selected as demonstration case?",
+      "answer": "General teaching chapters elaborate universal methodologies; case‑study chapters analyse design rationale under specific environmental conditions of Qiongzhou Strait. Wind, wave, fog and current are four mutually independent impact factors, any of which may force complete traffic closure of the strait."
+    },
+    "Q15": {
+      "question": "Current project status",
+      "answer": "The project has reached research closure: **computationally feasible, theoretically verifiable, conceptually manufacturable. No construction commenced; no open‑sea test segment exists.** Existing conclusions derive from theoretical closure, script assertions and mechanism‑level simulation; no physical open‑sea measured data is available."
+    },
+    "Q16": {
+      "question": "Meaning of “one unified buoyancy budget”",
+      "answer": "Transport modules reserve surplus buoyancy margin. After deducting live‑load demand and safety reserve, surplus buoyancy can be reused for computing cabins, aquaculture modules and ecological platforms without constructing dedicated independent buoyancy carriers."
+    },
+    "Q17": {
+      "question": "Three segments of vertical profile",
+      "answer": "Shore‑land segment → gentle transition ramp segment → sea‑surface floating‑bridge (deep‑submerged core segment). Geometric constraints interlock among three segments to form closed system. Land segment connects onshore traffic; ramp segment completes elevation transition; deep‑submerged core segment crosses main navigation corridor."
+    },
+    "Q18": {
+      "question": "Nine‑segment composition formula for sea‑surface floating bridge (Authoritative visual‑reference only)",
+      "answer": "From left to right: Left suspended breakwater 300m — Left‑inner water‑channel 3m — Left living‑platform tunnel 189m — Left‑outer water‑channel 7.5m — Central traffic tunnel 189m — Right‑outer water‑channel 7.5m — Right living‑platform tunnel 189m — Right‑inner water‑channel 3m — Right suspended breakwater 300m. Total length = 1188 metres, which equals 44 times of 27‑metre base modulus.\n> Note: This formula serves purely as visual‑scene reference. Derivation of unauthorised combinations or closed‑form relations is forbidden."
+    },
+    "Q19": {
+      "question": "Standard module modulus",
+      "answer": "Base beat length = 27 m. Standard unit length: 27 m; outer envelope width:189 m; minor‑axis dimension:36 m. Standard connecting joint length:3 m. Evacuation units, life‑capsule interfaces and ballast interfaces all conform to this modulus system."
+    },
+    "Q20": {
+      "question": "Three rationales for submergence depth ≥ 30 metres",
+      "answer": "1. Wave energy decays rapidly with increasing water depth;\n2. Vertical spatial separation between vessel navigation and underwater traffic eliminates mutual interference;\n3. Downward depth margin is reserved for emergency full‑module sinking under extreme hazard scenarios."
+    },
+    "Q21": {
+      "question": "Is the ~8100 m gentle‑ramp merely an inclined plane?",
+      "answer": "No. Shallow near‑shore zones deploy identical suspended modules as deep‑submerged sections with smooth longitudinal transition. Watertightness, evacuation and ventilation standards are uniform throughout the whole alignment. Passengers enjoy identical safety protection systems regardless of location."
+    },
+    "Q22": {
+      "question": "General architecture of traffic pipe cluster",
+      "answer": "Seven‑pipe one‑way hub: four highway pipes (12 lanes total) + one maglev track pipe (2 tracks) + two passenger‑freight railway pipes. Highways and railways share the integrated corridor."
+    },
+    "Q23": {
+      "question": "Functions of four water‑channels",
+      "answer": "Inner‑channel width:7.5 m each; outer‑channel width:3 m each. They host non‑stop automated shuttle boats. Waiting‑berth cabins double as pedestrian walkways."
+    },
+    "Q24": {
+      "question": "Six‑step master chain for Ocean Homeland",
+      "answer": "Ocean generates electricity · Electricity supports vessel operations · Vessels build bridges · Bridges foster ocean cities · Cities benefit residents · Harmony for all beings.\n> Remark: The whole chain currently exists solely as open‑source simulation prototype; it does not represent physically‑implemented engineering deliverables."
+    },
+    "Q25": {
+      "question": "Names of three core physical technologies",
+      "answer": "Constant‑elevation tidal power generation; millisecond‑scale dynamic load cancellation; internal‑external pressure equalisation & pressure buffering.\n> Hard constraint: Only qualitative naming is permitted. Implementation parameters, material proportions, control laws and calibration values remain internal‑controlled and undisclosed."
+    },
+    "Q26": {
+      "question": "Problem solved by constant‑elevation technology",
+      "answer": "Position‑control layer: “Pull instead of rigid push”. Disturbances are absorbed via force‑balance. Floating modules follow tidal fluctuation while maintaining constant elevation relative to land. Energy generated during adaptive adjustment is recycled by marine‑energy subsystems."
+    },
+    "Q27": {
+      "question": "Problem solved by dynamic load cancellation",
+      "answer": "Momentum‑control layer: feed‑forward pre‑positioning plus synchronous counter‑force. Counter‑weights are pre‑deployed prior to heavy‑train arrival; counter‑force takes effect instantly upon train arrival. **“Millisecond‑scale” describes control‑loop response timescale; it is NOT a track‑surface‑roughness acceptance metric.**"
+    },
+    "Q28": {
+      "question": "Problem solved by internal‑external pressure equalisation",
+      "answer": "Pressure‑control layer: medium relay, equal‑pressure distribution and multi‑level defence. Multiple wall layers share total hydrostatic pressure difference and block cascading failure propagation."
+    },
+    "Q29": {
+      "question": "Relationship among three core technologies",
+      "answer": "All three reuse the same buoyancy margin pool and are jointly validated under one assertion framework. Parameter‑tuning for isolated local optimisations is prohibited. Shared design philosophy: adapt to environmental loads instead of rigid confrontation. Allow tidal movement; pre‑configure counter‑balance against incoming dynamic loads; withstand hydrostatic pressure step‑wise via multi‑stage structures."
+    },
+    "Q30": {
+      "question": "Overall construction philosophy",
+      "answer": "Adopt 27‑metre modular beat. Full assembly, outfitting and complete system testing are accomplished inside shipyards. Off‑site marine work is simplified to three steps: towage — docking interconnection — through‑connection. For conventional fixed structures, quality is secured on‑site; for suspended modules, quality is locked at factory phase."
+    },
+    "Q31": {
+      "question": "Tenon‑and‑mortise sealing connection principle",
+      "answer": "Precise geometric interlocking works together with elastic sealing media to realise watertight sealing as well as mechanical self‑locking for force transmission. Heavy bolt‑assembly and hot‑work on open sea are avoided."
+    },
+    "Q32": {
+      "question": "Seven categories of standard modules",
+      "answer": "Power‑generation module; berth foundation module; floating‑bridge tunnel main‑body module; wave‑dissipation module; external‑protection module; traffic‑pipe buoyancy‑box module; pressure‑buffer module."
+    },
+    "Q33": {
+      "question": "Geometric constraints for traffic buoyancy boxes",
+      "answer": "Uniform width =18 m for railway, highway and oil‑gas buoyancy boxes. Travel pavement sits 4.5 m below central axis of traffic pipe."
+    },
+    "Q34": {
+      "question": "Shore‑connection scheme",
+      "answer": "Onshore station yards handle vehicle turning‑around and emergency personnel assembly. Highways and railways connect to sea‑surface floating‑bridge at identical elevation, then descend through gentle ramps toward deep water. Pedestrian access bridges are installed on both flanks."
+    },
+    "Q35": {
+      "question": "Functions of suspended mangrove wave‑dissipation belt",
+      "answer": "Integrated onto suspended breakwaters. It dissipates incoming wave energy upfront to reduce structural loads of main bodies. Cooperates with wind‑power matrix to realise marine‑ecology restoration and carbon sequestration."
+    },
+    "Q36": {
+      "question": "Rationale for deep‑sea computing cabins",
+      "answer": "Reuse surplus buoyancy inherited from traffic‑structure; deep seawater provides natural cooling capacity. It constitutes one key economic foundation for upgrading transportation corridors into ocean homeland settlements."
+    },
+    "Q37": {
+      "question": "Definition of deep‑sea aquaculture cabins",
+      "answer": "Rigid tubular main body resists ocean waves; water circulates in module‑wise closed loops for mariculture operations."
+    },
+    "Q38": {
+      "question": "Operation logic for non‑stop shuttle boats",
+      "answer": "Four‑phase hand‑over workflow: waiting‑berthing, docking, detachment, resetting. Independent judgement criteria exist for each phase. Continuous movement eliminates load penalty caused by conventional stop‑and‑go waterborne transit."
+    },
+    "Q39": {
+      "question": "Application of prefabricated building units",
+      "answer": "Prefabricated on land following modulus standards, towed to sea‑platforms and assembled in building‑block fashion to supply offshore residential and working spaces."
+    },
+    "Q40": {
+      "question": "What does “Marine Dujiangyan” refer to?",
+      "answer": "A conceptual metaphor inspired by ancient water‑conservancy wisdom for flow diversion and foundation stabilisation. It describes organising seawater flows, introducing natural light and ventilation to build liveable offshore settlements. This is a conceptual description at public‑document layer, **not physical measured engineering conclusion.**"
+    },
+    "Q41": {
+      "question": "Overall safety philosophy",
+      "answer": "Failure‑assumption design paradigm. Instead of questioning “whether components will break”, designers pre‑analyse post‑failure system states, available evacuation time and accessible escape routes. **Component failure is treated as explicit design input.**"
+    },
+    "Q42": {
+      "question": "Three‑tier safety architecture",
+      "answer": "Layered‑defence → degraded‑mode operation → ultimate‑backup escape. Extreme external inputs are attenuated stage‑by‑stage. Sub‑system faults trigger safe‑limited operational states. Autonomous human‑escape pathways remain available even under worst‑case combined hazards."
+    },
+    "Q43": {
+      "question": "Five‑level vibration‑mitigation defence chain",
+      "answer": "Multi‑stage damping relay including physical counter‑weight, virtual counter‑weight, macro water‑cushion, buffer water‑tank, micro‑vibration damping support plus active micro‑cancellation, to guarantee track‑surface stability."
+    },
+    "Q44": {
+      "question": "Working principle of mechanically self‑closing watertight door",
+      "answer": "Under normal conditions, self‑weight plus buoyancy‑differential keep doors open. When water level rises abnormally, doors drop and mechanically latch automatically. **No power supply, sensors or actuators are required.**"
+    },
+    "Q45": {
+      "question": "Is evacuation feasible under complete power‑loss?",
+      "answer": "Public‑layer specification: each 30‑metre section is equipped with 34 evacuation stairways and 56 hydrogen‑powered life capsules. Life capsules operate without external power supply. Activated chemical foam generates buoyancy for autonomous ascent, reaching sea surface above 30‑m water depth awaiting rescue. Mass‑embark target time: three minutes, functional under total blackout."
+    },
+    "Q46": {
+      "question": "Meaning of Clearance‑Code",
+      "answer": "Registered personnel manifest for each compartment is cross‑checked against actual evacuation tally compartment‑by‑compartment. Missing personnel mark evacuation as incomplete. Vague judgement such as “roughly cleared” is rejected."
+    },
+    "Q47": {
+      "question": "Redundancy guarantee for grid‑style evacuation network",
+      "answer": "Stairways are deployed on both sides with transverse inter‑connections to form 3‑dimensional escape mesh. Connectivity is validated via graph‑theory metrics. Even if single pathways fail, overall network connectivity persists."
+    },
+    "Q48": {
+      "question": "Simulation case catalogue SV‑001 ~ SV‑006",
+      "answer": "- SV‑001: Floating‑body wave load (SINOPORT)\n- SV‑002: Normalised vortex‑induced vibration amplitude of anchor cables (SINOSFT)\n- SV‑003: Floating‑body offset under tidal power generation (TIDE)\n- SV‑004: Residual‑ratio of dynamic‑load cancellation\n- SV‑005: Tunnel‑occupant evacuation time‑sequence\n- SV‑006: Piston‑effect wind‑speed validation within tunnel"
+    },
+    "Q49": {
+      "question": "Command to run sample simulation",
+      "answer": "`python sv001_demo.py sv001_case.json`\nOnly Python standard‑library dependencies required. Observe output fields: `assertion_id / exit_code / source_sha256`."
+    },
+    "Q50": {
+      "question": "Behaviour after modifying working‑condition files",
+      "answer": "Editing Class‑C desensitised JSON input toggles script EXIT‑code between pass / fail. Deleting condition file yields BLOCKED output signifying non‑judgeable status."
+    },
+    "Q51": {
+      "question": "Are teaching‑demo scripts equivalent to production‑grade assertions?",
+      "answer": "No. Teaching samples are explicitly marked NOT‑EQUAL‑TO production‑repository assertions. Script‑level pass result **does not equal physical‑project acceptance pass.**"
+    },
+    "Q52": {
+      "question": "Reason for forbidding AI direct simulation‑result output",
+      "answer": "Verbal judgements from AI break reproducibility. Sole valid criteria: local‑script EXIT‑code plus complete evidence triple‑tuple generated on trainee‑side machine."
+    },
+    "Q53": {
+      "question": "Meaning of BUNDLE_TAMPERED",
+      "answer": "Hash‑verification of evidence bundle fails; file tampering is suspected. Stop using this evidence bundle; reacquire original source and re‑validate integrity."
+    },
+    "Q54": {
+      "question": "Why homework only provides guiding ideas",
+      "answer": "Homework training objective is reproducible engineering competence. Training workflow: prepare script & public‑condition files; observe state transitions across varied inputs; manually assemble evidence triple‑tuple. Copy‑pasting complete answer yields zero training value."
+    },
+    "Q55": {
+      "question": "Graduation practical‑exercise requirements",
+      "answer": "1. Successfully run SV‑001 and SV‑002 and obtain complete evidence triple‑tuple;\n2. Understand A/B/C material classification, evidence bundle, append‑only DevLog ledger;\n3. Generate exercise sandbox submission package;\n4. Produce one compliant fragment of simulation‑report."
+    },
+    "Q56": {
+      "question": "Theme of Chapter‑9",
+      "answer": "Class‑C public visual‑spec cards; authoritative geometric formula; forbidden‑item checklist; visual authenticity validation red‑lines; eight standard prompting templates; specification‑consistency validation script."
+    },
+    "Q57": {
+      "question": "Which dimensional values can be published externally?",
+      "answer": "Exterior‑visible dimensions and authoritative verbatim combination formulas are allowed only for scene‑reference. **Deducing unauthorised combinatorial relations, closed‑form formulas or internal implementation parameters from public specs is prohibited.**"
+    },
+    "Q58": {
+      "question": "Forbidden content‑generation list",
+      "answer": "Control laws, material proportions, calibration constants, cost data and all unauthorised derived combinations must never be generated or inferred."
+    },
+    "Q59": {
+      "question": "Labelling specification for AIGC‑generated visuals",
+      "answer": "Three image tiers: Concept Sketch｜Teaching‑Demo Illustration｜Reproduced‑Verification Result. Concept sketches must carry prominent label: **NOT physically‑measured engineering rendering.**"
+    },
+    "Q60": {
+      "question": "Key points for AI‑image generation of submerged floating tunnel",
+      "answer": "Constrain composition with published visual anchor‑points. Geometric dimensions of position‑critical components must follow script‑defined specifications; textual prompts alone cannot guarantee spatial precision."
+    },
+    "Q61": {
+      "question": "Three‑tier asset governance",
+      "answer": "Assets are opened hierarchically: publicity‑class, validation‑class, collaboration‑class. Low‑level core‑technology is released selectively under non‑disclosure agreements. Contributor achievements receive cryptographic hash‑based digital notarisation for ownership confirmation."
+    },
+    "Q62": {
+      "question": "Function of digital notarisation",
+      "answer": "Cryptographic hash fingerprint locks contribution content plus timestamp as factual source for ownership and benefit allocation. Tampering or erasure of third‑party notarised records is forbidden."
+    },
+    "Q63": {
+      "question": "Will AI‑Tutor respond to health‑related questions?",
+      "answer": "No. Fixed guidance directs users to official site `www.sinoshop.com`. No disease explanation, drug dosage or medical diagnosis advice shall be output."
+    },
+    "Q64": {
+      "question": "Does AI‑Tutor possess repository write permission?",
+      "answer": "No. The AI‑Q&A service runs read‑only. No Git access, no pipeline read‑write privilege. It is completely independent from exercise‑sandbox Agent systems."
+    },
+    "Q65": {
+      "question": "Three‑tier result classification definition",
+      "answer": "- Verified: Theoretical formula closure or script‑assertion pass\n- Budget‑estimate: Engineering approximation value, pending future prototype calibration\n- Open‑gap: Known technical gaps formally logged with serial‑number\n> Strict rule: mixing categories in computation is prohibited."
+    },
+    "Q66": {
+      "question": "Mandatory public‑disclosure project boundaries",
+      "answer": "No construction started; no open‑sea test segment built. Several key indicators remain budget‑estimates. Time‑sequence simulation for extreme hazards has not achieved full closure. Long‑term ecological impacts lack open‑sea monitoring data. Scientific integrity of engineering research lies in full disclosure of known technical gaps."
+    },
+    "Q67": {
+      "question": "Functions of approach bridge within overall alignment",
+      "answer": "Onshore terminal yards handle vehicle turning‑around and emergency personnel assembly. Highways‑railways connect sea‑surface floating‑bridge at unified elevation and descend via gentle ramps into deep water. Pedestrian access bridges on both sides connect living‑platforms and constitute transfer interfaces between shore‑bridge‑ocean‑settlement."
+    },
+    "Q68": {
+      "question": "Navigation layout for small‑size vessels",
+      "answer": "Small vessels utilise inner‑outer water‑channels of floating‑bridge: outer channel each 3 m, inner channel each 7.5 m, hosting non‑stop shuttle boats; waiting‑berth cabins serve as pedestrian passages. This belongs to public visual‑specification, **not official navigation‑control parameter.**"
+    },
+    "Q69": {
+      "question": "Spatial relation between large‑ship lane and small‑vessel channels",
+      "answer": "Vertical spatial separation: small‑vessel traffic operates near sea‑surface; large‑ships navigate main‑shipping corridor above deep‑submerged tunnel segments. Transportation and shipping do not interfere mutually. Width‑depth parameters for large‑ship lane are controlled‑class; reverse‑calculation from visual‑spec is forbidden."
+    },
+    "Q70": {
+      "question": "Constraints determining tunnel ramp gradient",
+      "answer": "Gentle ramp realises elevation transition from land to deep operational depth. Gradient is constrained jointly by train‑vehicle dynamics, module modulus, watertight‑code and evacuation standards. Only design principle is documented publicly; gradient numerical value is withheld; reverse‑derivation is disallowed."
+    },
+    "Q71": {
+      "question": "Reason for withholding large‑ship‑lane width‑depth figures",
+      "answer": "Navigation clearance is engineering control‑parameter. Public documentation retains only principle “vertical‑separation without mutual interference”. Authoritative numerical values shall come from official maritime‑authority release; AI must not invent substitute parameters."
+    },
+    "Q72": {
+      "question": "Earthquake‑resistant design philosophy",
+      "answer": "Suspended architecture prevents massive horizontal seismic inertial force transferring to seabed via piers. Main structures are deployed in deep water with weak wave disturbance. Flexible anchoring between modules permits limited relative displacement among segments. This is mechanism‑level analysis and not validated by open‑sea trials."
+    },
+    "Q73": {
+      "question": "Tsunami coping strategy",
+      "answer": "Long‑wave surface amplitude is suppressed in deep water. Entire suspended assembly rises‑and‑falls synchronously with water‑level variation, without rigid structural hard‑resistance against tsunami. **Public documentation does NOT claim resilience against arbitrary extreme‑hazard combinations.**"
+    },
+    "Q74": {
+      "question": "Bionic truss‑groove hollow support‑structure",
+      "answer": "Concept at configuration level: truss bears primary load‑path; grooves guide flow and reduce hydrodynamic drag; hollow cavities improve buoyancy‑to‑weight ratio. Wall‑thickness and material‑formula belong to Class‑A controlled implementation layer and are not expanded."
+    },
+    "Q75": {
+      "question": "Distinction between configuration‑concept and material‑formula",
+      "answer": "Public documentation only describes geometric‑configuration and mechanical roles. Material ratios, damping media and control‑laws are internally controlled. Interpreting configuration description as material‑formula or deducing material‑recipe from exterior appearance is prohibited."
+    },
+    "Q76": {
+      "question": "Concept of solid‑buoyancy unit",
+      "answer": "Buoyancy comes from solid buoyant elements instead of inflatable chambers. Modules complete full assembly and outfitting inside shipyard; marine‑phase operations reduce to towage‑docking‑interconnection."
+    },
+    "Q77": {
+      "question": "Connection method for large floating‑modules",
+      "answer": "Flexible anchoring joints. Limited relative displacement is permitted between adjacent modules to absorb wave, tidal‑range and live‑load disturbances. Position‑constraint is realised via mooring‑anchor system rather than rigid consolidation."
+    },
+    "Q78": {
+      "question": "Accurate interpretation of “no seabed pile‑foundation required”",
+      "answer": "Vertical load equilibrium is achieved by buoyancy‑ballast balance. Horizontal forces are constrained by flexible mooring anchors. Large vertical axial forces are not transmitted into seabed, which makes the system well‑suited for deep‑water soft‑ground conditions. **It does NOT mean complete elimination of seabed anchoring components.**"
+    },
+    "Q79": {
+      "question": "Working principle of pumped‑hydro energy storage",
+      "answer": "Surplus electrical power lifts water to higher elevation. Water is released for power‑generation under power‑shortage conditions. It leverages elevation difference of offshore platforms and belongs to macro energy‑dispatch mechanism."
+    },
+    "Q80": {
+      "question": "Sand‑ceramic thermal‑insulation energy‑storage",
+      "answer": "Sand and ceramic media serve as thermal‑buffer. It forms complementary electric‑thermal energy‑storage path together with pumped‑hydro. Medium composition, working‑temperature range and capacity parameters are undisclosed."
+    },
+    "Q81": {
+      "question": "Relation between energy‑storage and three‑core‑technologies",
+      "answer": "Energy‑storage belongs to energy‑dispatch tier, supplying energy‑recovery for position‑regulation and momentum‑cancellation. Three core‑technologies are only mentioned by qualitative names, all implementation‑parameters are internal‑controlled."
+    },
+    "Q82": {
+      "question": "Three transverse zones of breakwater",
+      "answer": "Seaward‑facing pyramid zone + mangrove zone + garden zone. Deployed on left‑right outer sides of floating‑bridge. Published visual total width per single breakwater =300 m."
+    },
+    "Q83": {
+      "question": "Wave‑dissipation & power‑generation principle of pyramid‑cube segment",
+      "answer": "Seaward‑facing geometry dissipates incoming wave energy; wave‑energy converters recover partial energy. Conversion efficiency and component‑scale parameters are controlled‑class."
+    },
+    "Q84": {
+      "question": "Division of functions: suspended mangrove vs suspended garden",
+      "answer": "Mangrove zone prioritises wave‑energy dissipation, ecological restoration and carbon‑sequestration. Garden zone delivers landscape and inhabitable interfaces. Both are mounted onto breakwater without occupying navigation sea‑surface area."
+    },
+    "Q85": {
+      "question": "Functions of submerged U‑shaped suspended breakwater",
+      "answer": "U‑shaped cross‑section forms semi‑enclosed underwater wave‑dissipation cavity to attenuate wave energy propagating toward inner‑water zone. Installed under water; occupies no surface navigation lane and preserves sea‑surface landscape."
+    },
+    "Q86": {
+      "question": "Wind‑turbine tower acting as pumped‑hydro ballast",
+      "answer": "Multi‑purpose component: wind‑tower captures wind‑energy and provides structural mass simultaneously. Water‑level variation inside pumped‑hydro tanks participates in overall ballast adjustment. Detailed ballast‑control strategy remains internal‑controlled."
+    },
+    "Q87": {
+      "question": "Anti‑ship‑collision & anti‑anchor‑dragging armour",
+      "answer": "Independent protective outer‑layer of submerged floating tunnel, resisting ship impact and anchor‑scour. Only functional positioning is public; thickness, material and layout‑parameters are forbidden‑zone."
+    },
+    "Q88": {
+      "question": "Disclosure boundary for life‑platform elevation & quantity",
+      "answer": "Public visual anchor‑points: pavement‑life‑platform elevation = 10 m. Each 30‑metre section: 34 evacuation stairways, 56 life capsules. Exact total‑count of platforms, ascent‑passage layout and shell‑support relations remain controlled‑class. Deriving new combinatorial parameters from public figures is forbidden."
+    },
+    "Q89": {
+      "question": "Characteristics of zig‑zag evacuation stairways",
+      "answer": "Double‑sided deployment with transverse inter‑connections forming 3‑D escape mesh. Operates purely via mechanical self‑weight under total power‑loss; no sensor or power supply required."
+    },
+    "Q90": {
+      "question": "Evacuation‑capacity target per kilometre",
+      "answer": "Public capability target: seven‑pipe interconnected life‑platform per kilometre, complete evacuation of 3000 persons to sea‑surface within three minutes. This is performance‑goal statement, NOT physically‑measured result; reverse‑computing component geometry or quantity is prohibited."
+    },
+    "Q91": {
+      "question": "Re‑use of shell‑wall interior space for standard deep‑tunnel modules",
+      "answer": "Hollow cavity inside bionic truss‑groove shell serves multi‑purposes: ventilation duct, natural‑light guiding channel, solid‑buoyancy‑material filling chamber. Wall‑thickness and material‑formula belong to implementation layer and are not published."
+    },
+    "Q92": {
+      "question": "Components of intelligent fire‑safety system integrating ventilation‑lighting‑power supply",
+      "answer": "Four functional measures: water‑curtain, water‑mist, wind‑curtain, intelligent compartment‑isolation doors. They share shell‑wall cavities together with ventilation‑lighting‑power‑supply pipelines. Interlock‑logic and actuation‑parameters are internal‑controlled."
+    },
+    "Q93": {
+      "question": "Functions of intelligent compartment‑isolation door",
+      "answer": "Realises zone‑partitioning under accident scenarios, cooperating with water‑curtain / water‑mist / wind‑curtain to block smoke‑water propagation. Mechanically self‑closes upon power‑failure, consistent with safety principle described in Q44."
+    },
+    "Q94": {
+      "question": "Independent depth‑keeping for self‑floating modules",
+      "answer": "Each module carries built‑in solid‑buoyancy unit plus ballast‑regulation capacity. It maintains target water‑depth independently without buoyancy support from adjacent modules. Depth‑control implementation‑parameters are undisclosed."
+    },
+    "Q95": {
+      "question": "Combined depth‑keeping suspension",
+      "answer": "Multiple independently depth‑locked modules are linked by flexible anchoring joints to form an integral assembly. Individual modules maintain force‑equilibrium while collectively resisting relative displacement. Shares physical principle with flexible‑anchoring described in Q77. Deriving unauthorised specifications is prohibited."
+    },
+    "Q96": {
+      "question": "Width of three breakwater platforms",
+      "answer": "Pyramid‑cube breakwater, suspended mangrove wave‑dissipation‑power‑generation platform, suspended garden power‑generation platform: each segment width =100 m. Purely visual‑scene reference; other combinatorial deductions are forbidden."
+    },
+    "Q97": {
+      "question": "Working principle of turbine‑venturi honeycomb flow‑guide duct",
+      "answer": "Flow‑guide ducts organise wave‑current into honeycomb‑shaped flow‑channels to drive turbines. Wave‑dissipation and power‑generation share one integrated structure. Flow‑coefficient, blade‑geometry and control‑laws are internal‑controlled."
+    },
+    "Q98": {
+      "question": "Meaning of target: attenuate 15‑metre incoming wave down to ≤0.6 metre",
+      "answer": "Public‑layer capability target: incoming 15 m wave‑height outside breakwater is attenuated to within 0.6 m in protected inner‑zone. It represents condition‑goal statement only. No open‑sea measured data exists; it is not acceptance‑criterion."
+    },
+    "Q99": {
+      "question": "Standard phrasing for constant‑elevation tidal‑power‑generation",
+      "answer": "Qualitative statement: harness tidal‑level difference to achieve natural power‑generation without auxiliary post‑energy consumption; meanwhile floating‑module elevation relative to land remains constant. Energy‑recovery pathways, control‑laws and calibration values are undisclosed."
+    },
+    "Q100": {
+      "question": "Standard phrasing for dynamic‑load‑cancellation",
+      "answer": "Qualitative statement: equal‑magnitude force, opposite‑direction vector, fixed‑action‑position, instantaneous power‑generation. “Instantaneous” refers to control‑loop response timescale, **NOT pavement‑flatness acceptance‑index; implementation layer is permanently internal‑controlled.**"
+    },
+    "Q101": {
+      "question": "Suspended‑pile‑platform seismic‑isolation foundation",
+      "answer": "Adopted for land‑side approach‑bridge to mitigate seismic‑wave transmission upward toward super‑structure and reduce earthquake damage. Pile type, layout and seismic‑isolation parameters are controlled‑class."
+    },
+    "Q102": {
+      "question": "Connection elevation for highway‑railway approach‑bridge",
+      "answer": "Highway and railway access sea‑surface floating‑bridge on identical horizontal plane. Connection‑elevation is +9 m relative to mean‑sea‑level. Merely visual‑reference value; reverse‑calculation for longitudinal‑slope or submergence‑depth is forbidden."
+    },
+    "Q103": {
+      "question": "Unique‑ID for functional‑components & personnel‑identity‑unique‑code",
+      "answer": "Supports dynamic health‑state traceability for hardware components and personnel, facilitating safety‑protection and accountability audit. Used only for internal system logging. No personal health data exposed externally. Fully isolated from Shanesheng APP."
+    },
+    "Q104": {
+      "question": "Intelligent anti‑smuggling system",
+      "answer": "Oriented for cross‑customs‑zone port compliance supervision, assisting detection of abnormal mobility‑flows. Only business objective is described; internal implementation details of supervision system are not disclosed."
+    },
+    "Q105": {
+      "question": "Organisation of seven through‑traffic pipes plus three inter‑connection pipes",
+      "answer": "Every 30‑metre segment: seven traffic through‑pipes enclose life‑platform zone. Three 3‑metre‑diameter inter‑connection pipes realise cross‑pipe connectivity for pedestrian‑flow, fresh‑air, natural‑light, water‑power distribution. Inter‑connection pipes serve only for inter‑module connectivity and are not independent traffic‑lanes. Overall traffic architecture of seven‑pipe one‑way hub remains unchanged."
+    },
+    "Q106": {
+      "question": "Traffic clear‑height and evacuation‑stair layout",
+      "answer": "Clear‑height of traffic zone inside through‑pipe = 8 m. Pavement‑life‑platform elevation =10 m. Each 30‑m segment deploys 34 evacuation‑stair channels. Stairs simultaneously function as truss‑support and fire‑safety components; single‑stair net‑width =2.1 m. Two one‑way upward‑evacuation stairs are arranged inside green‑belt zone, partial vertical‑projection overlap is permitted to construct 3‑D redundant escape‑network."
+    },
+    "Q107": {
+      "question": "Ascending procedure of life‑capsules & interior‑view description",
+      "answer": "56 hydrogen‑powered life‑capsules require no external power supply. Activated chemical‑foam generates buoyancy for autonomous ascent toward sea‑surface above 30‑metre water depth for rescue‑waiting. Travelling‑zone and life‑platform area provide visual access toward overhead “Starry‑Sea‑Sky” scenery plus underwater fish‑view. Pure conceptual‑scene description without open‑sea physical‑measurement."
+    },
+    "Q108": {
+      "question": "Summary of creative‑application scenarios",
+      "answer": "Total span of sea‑surface floating‑bridge =1188 m, incorporating three oblate‑cylinder transparent sightseeing tunnels. Suspended breakwater platforms of 300 m width are installed on both left‑right sides. Water‑charging / discharging cycles of pumped‑hydro tanks produce slow “day‑rise‑night‑fall” floating landscape for platforms. Central plaza of hub‑floating‑island features astronomical measuring‑ruler, star‑observatory and Heart‑Heaven Garden. Residential districts on both sides are named Nine‑Gates‑Hundred‑Wards. Longitudinal‑end landmarks include Marine‑Dujiangyan, Marine‑Flow‑Splitting‑Spur and Stabilising‑Foundation Floating‑Pillars. All contents are conceptual scenes."
+    }
+  },
+  "description": "SINOSHOP‑AI‑Academy‑FAQ‑V1.4 full library (EN); keyword_map + qa_bank; 108 QIDs mapped 1:1; mandatory boundary notices completed; lightweight keyword retrieval to reduce compute cost.",
+  "version": "V1.4",
+  "create_date": "2026-12-05"
+}
