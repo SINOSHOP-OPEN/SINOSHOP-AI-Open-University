@@ -1,5 +1,29 @@
 # SINOSHOP AI Open University · AI Fact‑Task Platform
 
+<!-- REPO_LOGO:BEGIN -->
+<div align="center">
+  <img src="assets/logo/sinoshop-medallion.png" alt="SINOSHOP" width="120" />
+  <br /><b>SINOSHOP 海洋家园 · 开源生态</b>
+</div>
+
+<!-- REPO_LOGO:END -->
+
+<!-- REPO_MOTIFS:BEGIN -->
+<div align="center">
+<b>中华传统纹样 · 原作者水印署名保留 / Traditional motifs · author watermark preserved</b><br />
+<img src="assets/motifs/motif_001.png" alt="火焰纹" width="72" title="火焰纹" />
+<img src="assets/motifs/motif_002.png" alt="冰晶纹" width="72" title="冰晶纹" />
+<img src="assets/motifs/motif_003.png" alt="璎珞纹" width="72" title="璎珞纹" />
+<img src="assets/motifs/motif_004.png" alt="莲花冠" width="72" title="莲花冠" />
+<img src="assets/motifs/motif_005.png" alt="水波纹" width="72" title="水波纹" />
+<img src="assets/motifs/motif_006.png" alt="卷草冠" width="72" title="卷草冠" />
+<img src="assets/motifs/motif_007.png" alt="牡丹纹" width="72" title="牡丹纹" />
+<img src="assets/motifs/motif_008.png" alt="藻井纹" width="72" title="藻井纹" />
+<img src="assets/motifs/motif_009.png" alt="云纹" width="72" title="云纹" />
+</div>
+
+<!-- REPO_MOTIFS:END -->
+
 > **我们正在打造全球第一个验证 AI 实践海工工作能力的平台。用真实的物理约束和密码学存证，为 AI 的工程能力立下可信的标尺。**
 > *We are building the world's first platform to verify AI's practical capability in marine engineering. With real‑world physical constraints and cryptographic attestation, we set the trusted benchmark for AI engineering competence.*
 
