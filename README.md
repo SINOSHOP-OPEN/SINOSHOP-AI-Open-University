@@ -69,6 +69,16 @@ python faq/V1.4-r2/lib/lightweight_query_demo.py
 #    MISS → 未命中，按设计转交上层处理
 ```
 
+实际运行输出：
+
+```
+什么是证据三元组 -> HIT 2
+悬浮隧道潜深为什么30米 -> MISS (forward to LLM)
+氢能源救生舱怎么浮升 -> HIT 2
+```
+
+> **术语边界**：MISS 表示本地知识库未命中，由上层决定是否转交 LLM；平台本身不生成推测内容。核心机制表中的 `BLOCKED` 属于事实断言层判定，两者层级不同，不混用。
+
 不需要 API Key，不需要 GPU。示例脚本与知识库均在本仓库内，可独立复现。
 
 > **边界**：`facts-registry/` 断言运行入口与 `agent-leaderboard/` 为后续阶段内容，当前版本不提供，避免链接失效。
