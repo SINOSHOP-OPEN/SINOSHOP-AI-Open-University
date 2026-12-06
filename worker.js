@@ -275,6 +275,61 @@ function questionVariants(nq) {
   if (m) { const v = m[1] + '怎么' + m[2]; if (out.indexOf(v) < 0) out.push(v); }
   m = nq.match(/^(.*?)是怎么(.+)$/);
   if (m) { const v = m[1] + '怎么' + m[2]; if (out.indexOf(v) < 0) out.push(v); }
+  /* 定义类双向归一："什么是X" ↔ "X是什么"。库中定义条目两种语序都有
+     （如"悬浮隧道是什么？"与"什么是证据三元组？"），用户反着问时 lcsCjk
+     会被"是/什么"的位置差截断。仍只接受 cov===1，不误命中。 */
+  m = nq.match(/^什么是(.+)$/);
+  if (m) { const v = m[1] + '是什么'; if (out.indexOf(v) < 0) out.push(v); }
+  m = nq.match(/^(.+)是什么$/);
+  if (m) { const v = '什么是' + m[1]; if (out.indexOf(v) < 0) out.push(v); }
+  return out;
+}
+
+/* 反问澄清（CLARIFY）——纯规则、零 token。
+   场景：用户用枚举问法（有哪些/哪几种/什么类型），但检索命中的全是
+   "怎么选/如何选择"这类选型条目，说明库里没有直接答案、但有强相关的
+   可答问法。此时不烧 token 让模型猜、也不直接 MISS，而是把选择权交还
+   用户：给出命中的可答问法供点击（点击后走 A 级命中，仍是 0 token）。
+   触发条件刻意保守——只在「用户枚举 + top 无任何枚举型命中 + 有选型型
+   命中」三者同时成立时介入；宁可漏报退化为原 MISS，不可误报。 */
+const ENUM_RE = /(有哪些|哪几种|哪些|什么类型|什么种类|什么方式|什么形态|分类|都包括|包括哪些)/;
+const ENUM_STRIP_RE = /(有哪些|哪几种|哪些|什么类型|什么种类|什么方式|什么形态|分类|都包括|包括哪些)/g;
+const SELECT_RE = /(怎么选|如何选择|怎样选|选择依据|选型|哪种.*好|推荐)/;
+/* 从枚举问法抽核心实体：去疑问尾巴与枚举词，如"跨海有哪些方式"→"跨海"。 */
+function clarifyEntity(q) {
+  let e = String(q).replace(/[？?]/g, '').replace(ENUM_STRIP_RE, '');
+  e = e.replace(/^(请问|我想知道|关于)/, '').replace(/(的|啊|呢|呀|是什么)$/, '').trim();
+  return e;
+}
+function clarifyEntityShort(e) {
+  return e.replace(/(方式|形态|类型|种类|分类|清单)$/, '').trim();
+}
+/* top5 里是否已有真正回答枚举的条目（标题含核心实体 且 是枚举型）。
+   注意字面误命中不算——"边界有哪些"不含"跨海"，不能算回答了枚举问法。 */
+function hasEnumAnswer(entity, topChunks) {
+  if (!entity) return false;
+  return topChunks.some(function (c) {
+    const t = String(c.title || '').replace(/^Q\d+\s*[｜|]\s*/, '').trim();
+    return t.indexOf(entity) >= 0 && ENUM_RE.test(t);
+  });
+}
+/* 全库找含核心实体 + 选型信号的可答问法（标题级判定，最多 3 条）。 */
+function clarifyOptions(entity, chunks) {
+  const keys = [entity, clarifyEntityShort(entity)].filter(function (e, i, a) { return e && e.length >= 2 && a.indexOf(e) === i; });
+  const out = [];
+  const seen = {};
+  for (const k of keys) {
+    for (const c of chunks) {
+      const t = String(c.title || '').replace(/^Q\d+\s*[｜|]\s*/, '').trim();
+      if (!t || !/[？?]$/.test(t)) continue;
+      if (t.indexOf(k) < 0) continue;
+      if (!SELECT_RE.test(t)) continue;
+      if (seen[t]) continue;
+      seen[t] = 1;
+      out.push({ label: t, q: t });
+      if (out.length >= 3) return out;
+    }
+  }
   return out;
 }
 
@@ -496,8 +551,63 @@ function describeResponse(r) {
   return parts.join(' ');
 }
 
+/* 给 AI 调用加硬超时。线上实测单次调用可挂 25s 无响应，
+   没有超时的话 Worker 会被拖到墙钟上限，用户什么也拿不到。 */
+const AI_BUDGET_MS = 12000;
+function withTimeout(promise, ms, label) {
+  return Promise.race([
+    promise,
+    new Promise(function (_, reject) {
+      setTimeout(function () {
+        reject(new Error((label || 'op') + ' timeout after ' + ms + 'ms'));
+      }, ms);
+    })
+  ]);
+}
+
+/* 外部 AI 接入层（r55 · 多步架构的稳定地基）。
+   设计铁律：
+   1. 默认关闭：无 EXT_AI_KEY 时完全走下面的 CF AI 路径，行为零变化。
+   2. 密钥零硬编码：key/url/model 全从 env 读，绝不进代码/日志/detail。
+   3. 只发公开 FAQ 片段（buildMessages 的【知识库片段】来自公开仓库），不含 L3。
+   4. 失败不抛出到顶层：回退 CF AI，由调用方的 r50 摘录兜底。 */
+async function runExternalAI(env, messages, maxTokens) {
+  const key = env.EXT_AI_KEY;
+  if (!key || typeof key !== 'string' || !key.trim()) return null;
+  const url = (env.EXT_AI_URL || 'https://api.deepseek.com/v1').replace(/\/$/, '') + '/chat/completions';
+  const model = env.EXT_AI_MODEL || 'deepseek-chat';
+  const body = {
+    model: model,
+    messages: messages,
+    max_tokens: maxTokens || 900,
+    temperature: 0.2,
+    stream: false
+  };
+  const resp = await fetch(url, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + key },
+    body: JSON.stringify(body)
+  });
+  if (!resp.ok) throw new Error('ext_ai_http_' + resp.status);
+  const data = await resp.json();
+  const text = extractText(data);
+  if (!text || !String(text).trim()) throw new Error('ext_ai_empty_text');
+  return { text: String(text).trim(), model: model, mode: 'external' };
+}
+
 async function runAI(env, messages, maxTokens) {
-  const models = ['@cf/zai-org/glm-4.7-flash', '@cf/google/gemma-4-26b-a4b-it'];
+  /* 外部地基优先（若配置了专用 Key）；失败静默回退到 CF 双模型。 */
+  try {
+    const ext = await runExternalAI(env, messages, maxTokens);
+    if (ext) return ext;
+  } catch (e) {
+    /* 不把外部错误塞进 errors[]：密钥/URL 不进任何诊断输出。 */
+  }
+  /* 2026-12-06 换模型验证：
+     主模型 glm-5.3（比 4.7-flash 新），失败回退 4.7-flash。
+     移除 gemma-4-26b-a4b-it —— 它稳定返回空文本，作为兜底无意义。
+     若 glm-5.3 返回 403/5035，说明需要 Workers Paid，会自动落到 4.7-flash。 */
+  const models = ['@cf/zai-org/glm-5.3', '@cf/zai-org/glm-4.7-flash'];
   const errors = [];
   for (const m of models) {
     try {
@@ -571,6 +681,7 @@ const WIDGET_JS = "(function(){if(window.__AOU_TEACHER__)return;window.__AOU_TEA
 "var ph=add('aou-a','\\u68c0\\u7d22\\u77e5\\u8bc6\\u5e93\\u4e2d\\u2026');" +
 "try{var r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({q:q,lang:/[\\u4e00-\\u9fff]/.test(q)?'zh':'en'})});var d=await r.json();" +
 "if(d.status==='OFF_TOPIC'){ph.className='aou-msg aou-b';ph.textContent=d.answer;}" +
+"else if(d.status==='CLARIFY'){ph.className='aou-msg aou-b';ph.textContent=d.question;(d.options||[]).forEach(function(o){var b=document.createElement('button');b.className='aou-opt';b.textContent=o.label;b.onclick=function(){inp.value=o.q;form.onsubmit({preventDefault:function(){}});};ph.appendChild(b);});}" +
 "else if(d.answer){ph.className='aou-msg aou-a';ph.textContent=d.answer;" +
 "var tag=document.createElement('div');tag.className='aou-src';" +
 "var lbl=(d.mode==='extractive_fallback')?'\\u68c0\\u7d22\\u6458\\u5f55 \\u00b7 0 token':(d.tier==='A'?'\\u77e5\\u8bc6\\u5e93\\u76f4\\u7b54 \\u00b7 0 token':'\\u6a21\\u578b\\u4f5c\\u7b54 \\u00b7 '+d.model+' \\u00b7 forward:'+(d.forward||'-'));tag.textContent=lbl;ph.appendChild(tag);" +
@@ -699,6 +810,23 @@ export default {
         }, 200, origin);
       }
 
+      /* CLARIFY：用户枚举问法 + top 无任何枚举型命中 + 有选型型可答问法。
+         纯规则判定，零 token，不调用模型。给出可点击的替代问法，点击后
+         正常走 A 级命中。放在 A 级 return 之后，故对 108 条零漂移。 */
+      const cEntity = clarifyEntity(q);
+      const cTopChunks = top.map(function (r) { return index.chunks[r.i]; });
+      const cOpts = (ENUM_RE.test(q) && !hasEnumAnswer(cEntity, cTopChunks)) ? clarifyOptions(cEntity, index.chunks) : [];
+      if (cOpts.length) {
+        return json({
+          status: 'CLARIFY', layer: 'intent', tier: 'B', tokens_spent: 0,
+          query: q, reason: 'enum question, only selection-type entries in KB',
+          question: '您是想了解分类清单，还是想知道怎么选择？下面相关的问法可以先看看：',
+          options: cOpts,
+          note: 'CLARIFY 是理解层的澄清动作，不是答案。知识库暂无枚举型条目，给出可答的相近问法供选择。',
+          debug: debug ? { user_enum: true, entity: cEntity, enum_hit: hasEnumAnswer(cEntity, cTopChunks), select_hits: cOpts.length, best_score: Math.round(bestScore * 100) / 100 } : undefined
+        }, 200, origin);
+      }
+
       if (!best || bestScore < minScore) {
         return json({
           status: 'MISS', layer: 'retrieval', tier: 'B', tokens_spent: 0,
@@ -715,7 +843,7 @@ export default {
 
       let ai;
       try {
-        ai = await runAI(env, messages, maxTokens);
+        ai = await withTimeout(runAI(env, messages, maxTokens), AI_BUDGET_MS, 'runAI');
       } catch (e) {
         /* 模型不可用时不报错，降级为检索摘录：
            用户拿到相关原文 + 出处，而不是「服务异常」。零 token，且比报错有用。 */
