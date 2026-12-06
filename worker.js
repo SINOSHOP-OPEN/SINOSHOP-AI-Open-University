@@ -265,6 +265,19 @@ function exactCoverage(chunk, nq) {
 function isExactHit(chunk, nq) { return exactCoverage(chunk, nq) > 0; }
 /* ===== r10 基准结束 ===== */
 
+/* 自然问法变体：中文口语常把"X怎么Y"说成"X是怎么Y的"，
+   lcsCjk 子串会被中间的"是/的"截断而漏命中。此处只在 A 级原问法
+   未命中时补一轮变体匹配，且仅接受 cov===1 的完整命中，避免误命中。
+   不改动 r10 基准的 lcsCjk / exactCoverage 一行。 */
+function questionVariants(nq) {
+  const out = [nq];
+  let m = nq.match(/^(.*?)是怎么(.+?)的$/);
+  if (m) { const v = m[1] + '怎么' + m[2]; if (out.indexOf(v) < 0) out.push(v); }
+  m = nq.match(/^(.*?)是怎么(.+)$/);
+  if (m) { const v = m[1] + '怎么' + m[2]; if (out.indexOf(v) < 0) out.push(v); }
+  return out;
+}
+
 /* 递归下钻：包装对象 → 找到真正的问答数组 → 逐条产出。
    旧实现只探测固定键名，命中不了就退化为「每个顶层键一块」，
    整库会被塌成 5 个包装块，A 级分母因此失真。
@@ -647,6 +660,20 @@ export default {
         if (cov > 0) {
           if (cov === 1) { exactChunk = c; exactMode = 'exact'; bestCov = 1; break; }
           if (cov > bestCov) { bestCov = cov; exactChunk = c; exactMode = 'coverage'; }
+        }
+      }
+      /* 原问法未命中时，补一轮自然问法变体（如"是怎么…的"→"怎么…"）。
+         仅接受 cov===1 的完整命中，避免拉低门槛造成误命中。 */
+      if (!exactChunk) {
+        const nvs = questionVariants(nq);
+        for (let vi = 1; vi < nvs.length && !exactChunk; vi++) {
+          const nv = nvs[vi];
+          for (const c of index.chunks) {
+            if (c.is_entry !== true) continue;
+            if (c.path.indexOf('faq/') !== 0) continue;
+            if (!c.answer || c.answer.length < 20) continue;
+            if (exactCoverage(c, nv) === 1) { exactChunk = c; exactMode = 'variant'; bestCov = 1; break; }
+          }
         }
       }
 
