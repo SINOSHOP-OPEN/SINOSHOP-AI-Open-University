@@ -1,0 +1,23 @@
+name = "sinoshop-ai-teacher"
+# main 指向的文件就是 wrangler deploy 上传的那份。
+# 必须指向验收基线（sha256(LF) 见仓库变量 WORKER_SHA256_LF），否则上传的是未验收版本。
+main = "worker.js"
+compatibility_date = "2026-11-01"
+# Workers AI —— 无需任何第三方 API Key
+[ai]
+binding = "AI"
+# 知识库索引（单条 KV 记录）
+[[kv_namespaces]]
+binding = "AOU_INDEX"
+# CI 通道必须用显式 id：自动 provisioning 在干净 checkout 下可能每次建新 namespace，索引全丢。
+# 在 Dashboard → Workers & Pages → KV 查 title 为 sinoshop-aou-index 的 namespace，把 id 填在下面。
+id = "<KV namespace id>"
+[vars]
+# B 级下限：低于此分数且无领域词 → C 级拦截
+MIN_SCORE = "14"
+# 推荐入口已移除；若日后恢复，label 必须与 url 的 host 一致。
+# 路由：Pages 域内仅 /api/* 交给 Worker，其余请求仍走 Pages
+[[routes]]
+pattern = "open.sinoshop.org/api/*"
+zone_name = "sinoshop.org"
+# INGEST_TOKEN 不写在这里，由 CI Secret 注入或 API 部署注入。
