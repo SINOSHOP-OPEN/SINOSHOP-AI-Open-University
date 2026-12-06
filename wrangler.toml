@@ -10,8 +10,8 @@ binding = "AI"
 [[kv_namespaces]]
 binding = "AOU_INDEX"
 # CI 通道必须用显式 id：自动 provisioning 在干净 checkout 下可能每次建新 namespace，索引全丢。
-# 在 Dashboard → Workers & Pages → KV 查 title 为 sinoshop-aou-index 的 namespace，把 id 填在下面。
-id = "<KV namespace id>"
+# 取值来自历史实测（title=sinoshop-aou-index 的 namespace，部署后线上索引可读、chunk_count 非零）。
+id = "d4e9381814aa4751811fe32883fb637e"
 [vars]
 # B 级下限：低于此分数且无领域词 → C 级拦截
 MIN_SCORE = "14"

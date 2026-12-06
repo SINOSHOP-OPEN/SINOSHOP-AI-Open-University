@@ -46,6 +46,20 @@ jobs:
             exit 1
           fi
 
+      - name: Check deploy prerequisites
+        run: |
+          set -euo pipefail
+          # 缺发布凭证时早失败并说清缺哪一项，避免 wrangler 抛模糊错误。
+          if [ -z "${{ secrets.CLOUDFLARE_API_TOKEN }}" ]; then
+            echo "::error::仓库 secret CLOUDFLARE_API_TOKEN 未配置，无法发布 Worker"
+            exit 1
+          fi
+          if [ -z "${{ vars.CLOUDFLARE_ACCOUNT_ID }}" ]; then
+            echo "::error::仓库变量 CLOUDFLARE_ACCOUNT_ID 未设置"
+            exit 1
+          fi
+          echo "prerequisites OK"
+
       - name: Deploy to Cloudflare
         uses: cloudflare/wrangler-action@v4
         with:
@@ -53,15 +67,21 @@ jobs:
           accountId: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
           wranglerVersion: '4'
           command: deploy
+          # INGEST_TOKEN 只在仓库 secret 已配置时才上传。
+          # wrangler secret put 会"创建或替换"Worker secret：若传空值会把线上
+          # 已有的 INGEST_TOKEN 清掉，导致 /api/ingest 永久 401、索引再也无法更新。
+          # 因此缺 secret 时必须整块跳过上传，而不是传空值。
           secrets: |
-            INGEST_TOKEN
+            ${{ secrets.INGEST_TOKEN != '' && 'INGEST_TOKEN' || '' }}
         env:
           INGEST_TOKEN: ${{ secrets.INGEST_TOKEN }}
 
       - name: Smoke test health
         run: |
           set -euo pipefail
-          CODE=$(curl -sS -o /tmp/health.json -w '%{http_code}' https://ou.sinoshop.org/api/health || echo 000)
+          # 用 open.sinoshop.org：实测 ou.sinoshop.org 全域 301 抢先，
+          # 打 ou 会把"部署成功"误判成失败。
+          CODE=$(curl -sS -o /tmp/health.json -w '%{http_code}' https://open.sinoshop.org/api/health || echo 000)
           echo "HTTP $CODE"
           cat /tmp/health.json || true
           case "$CODE" in
