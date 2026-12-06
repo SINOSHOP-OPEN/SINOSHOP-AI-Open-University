@@ -46,12 +46,34 @@ jobs:
             exit 1
           fi
 
-      - name: Check deploy prerequisites
+      - name: Resolve deploy credential
         run: |
           set -euo pipefail
-          # 缺发布凭证时早失败并说清缺哪一项，避免 wrangler 抛模糊错误。
-          if [ -z "${{ secrets.CLOUDFLARE_API_TOKEN }}" ]; then
-            echo "::error::仓库 secret CLOUDFLARE_API_TOKEN 未配置，无法发布 Worker"
+          # OAuth access_token 有效期约 1 小时；refresh_token 长期有效且
+          # Cloudflare 的 refresh 端点只需公开的 client_id（无需 client_secret）。
+          # 因此若仓库配置了 CF_REFRESH_TOKEN，每次部署前自动换一枚新的
+          # access_token，CI 永不因凭证过期而中断；未配置则回退到静态
+          # CLOUDFLARE_API_TOKEN（长期 API Token 同样可用）。
+          if [ -n "${{ secrets.CF_REFRESH_TOKEN }}" ]; then
+            echo "using refresh_token flow"
+            RESP=$(curl -sS -X POST https://api.cloudflare.com/oauth2/token \
+              -H 'Content-Type: application/x-www-form-urlencoded' \
+              --data-urlencode 'grant_type=refresh_token' \
+              --data-urlencode "refresh_token=${{ secrets.CF_REFRESH_TOKEN }}" \
+              --data-urlencode 'client_id=54d11594-84e4-41aa-b438-e81b8fa78ee7')
+            TOKEN=$(printf '%s' "$RESP" | python3 -c 'import sys,json;print(json.load(sys.stdin).get("access_token",""))')
+            if [ -z "$TOKEN" ]; then
+              echo "::error::refresh_token 换取 access_token 失败"
+              exit 1
+            fi
+            echo "::add-mask::${TOKEN}"
+            echo "RESOLVED_TOKEN=${TOKEN}" >> "$GITHUB_ENV"
+          elif [ -n "${{ secrets.CLOUDFLARE_API_TOKEN }}" ]; then
+            echo "using static token"
+            echo "::add-mask::${{ secrets.CLOUDFLARE_API_TOKEN }}"
+            echo "RESOLVED_TOKEN=${{ secrets.CLOUDFLARE_API_TOKEN }}" >> "$GITHUB_ENV"
+          else
+            echo "::error::既无 CF_REFRESH_TOKEN 也无 CLOUDFLARE_API_TOKEN，无法发布 Worker"
             exit 1
           fi
           if [ -z "${{ vars.CLOUDFLARE_ACCOUNT_ID }}" ]; then
@@ -63,7 +85,7 @@ jobs:
       - name: Deploy to Cloudflare
         uses: cloudflare/wrangler-action@v4
         with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          apiToken: ${{ env.RESOLVED_TOKEN }}
           accountId: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
           wranglerVersion: '4'
           command: deploy
