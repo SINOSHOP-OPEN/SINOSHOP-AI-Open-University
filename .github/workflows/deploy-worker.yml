@@ -23,6 +23,26 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Verify deployment config (no placeholder / no dead route)
+        run: |
+          set -euo pipefail
+          # 红线：KV id 是占位符时，wrangler 会自动新建空 namespace，
+          # AOU_INDEX 改指空库后线上索引当场失联；路由指向 ou 域则是整站
+          # canonical 301 的死路由。两者都在上传代码之前拦掉。
+          KV_ID=$(sed -n 's/^id[[:space:]]*=[[:space:]]*"\([0-9a-f]\{32\}\)".*/\1/p' wrangler.toml | head -1)
+          if [ -z "$KV_ID" ]; then
+            echo "::error::wrangler.toml 的 KV namespace id 不是 32 位十六进制实测值（占位符会让索引失联），拒绝部署"
+            grep -n '^id' wrangler.toml || true
+            exit 1
+          fi
+          echo "KV id = $KV_ID"
+          if grep -q 'ou\.sinoshop\.org' wrangler.toml; then
+            echo "::error::wrangler.toml 路由指向 ou.sinoshop.org（整站 301 死路由），拒绝部署"
+            exit 1
+          fi
+          grep -n 'pattern[[:space:]]*=' wrangler.toml || true
+          echo "config OK"
+
       - name: Verify entrypoint hash (LF-normalized)
         run: |
           set -euo pipefail

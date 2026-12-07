@@ -11,6 +11,8 @@ binding = "AI"
 binding = "AOU_INDEX"
 # CI 通道必须用显式 id：自动 provisioning 在干净 checkout 下可能每次建新 namespace，索引全丢。
 # 取值来自历史实测（title=sinoshop-aou-index 的 namespace，部署后线上索引可读、chunk_count 非零）。
+# ⚠️ 占位符 <KV namespace id> 绝不可用于 deploy：wrangler 会自动新建空 namespace，
+#    AOU_INDEX 改指空库后线上 661 chunk 索引当场失联。
 id = "d4e9381814aa4751811fe32883fb637e"
 [vars]
 # B 级下限：低于此分数且无领域词 → C 级拦截
